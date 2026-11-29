@@ -9,7 +9,7 @@ tags: [instagram, tiktok, passive-income, home-equity, captions, stories, tax-st
 
 # Instagram — 2026-11 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-11.md]] and [[Clippings/instagram/stories/2026-11.md]]. Covers 2026-11-01 to 2026-11-27 so far.
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-11.md]] and [[Clippings/instagram/stories/2026-11.md]]. Covers 2026-11-01 to 2026-11-28 so far.
 
 ## Key Takeaways
 
@@ -227,6 +227,14 @@ tags: [instagram, tiktok, passive-income, home-equity, captions, stories, tax-st
 - **The lake cabin, almost done ([post](https://www.instagram.com/p/DgQfWRNTQKK/)).** Thanksgiving week turned into 14-hour renovation days. "The backsplash still isn't done. But the amount of love that's been poured into that home... my amazing friends kept showing up and got straight to business the second they walked in the door. That's the part the before and after photos never show." Why: "I'm not afraid of work. I just want all that work to build things we own, so we can spend our summers in Michigan with these exact people and let these houses pay for themselves. Almost there on #7. Sore back and all, I'd pick this life every time." Stories: "Pretty much why we bought the lake cabin. Rainy days, a fireplace on, games..." and "I love the feeling of seeing the results of your hard work"; furniture, couches and barstools in, TVs leveled, "we like put all the pieces together."
 - Skipped (Nov 27): the mock-Airbnb walkthrough banter, a blurry TV-subtitle clip and handle-only overlays.
 
+### Nov 28 — Buying a house or two every year, money IQ vs. EQ, and the last cabin push
+
+- **"We buy a house or 2" ([Reel](https://www.instagram.com/reel/DgSicC9zRHM/)).** "It was scary at 1st. But then do it once and you do it again and now it's just what we do every year." The new lake house is for Airbnb; another is on the beach in Indian Shores, Florida; "the rest at LTR." Why it took learning: "I come from Romania where multiple generations live a whole life in one house. They never sell, and they sure don't buy a 2nd one. So I had to learn a lot of new lessons and more importantly I had to forget some I brought with me from there or I would never became a millionaire investor." Closes with a question: which money lessons do you need to forget, and which do you need to learn? (Story on-screen text, same day: a lake house for "aprox $1,900/m" that "by the time you retire it paid for itself," saves on taxes and carries "special benefits as a licensed Realtor"; "our 7th house in 4 years." The caption below counts the lake house as the 8th investment property.)
+- **Money IQ vs. EQ ([Reel](https://www.instagram.com/reel/DgS_XqQTg1J/)).** "A financial advisor who's not a millionaire": they know everything you need to do but lack the emotional intelligence to do it themselves. IQ is tax law, investment types, company structures and calculating risk; EQ is your relationship with money, "what makes you take action, or holds you back. Even when you know what you are suppose to be doing." Four combinations: high IQ + high EQ (knows what to do and executes; strong security, calculated risk, high wealth-building potential); high IQ + low EQ (emotions override logic; self-sabotage risk); low IQ + high EQ (disciplined but lacks knowledge; stable, limited upside); low IQ + low EQ (reactive, very high risk). She doesn't ask which you are: "whichever you are and whichever you want to be just needs a DIFFERENT you! You need new habits and thoughts in your head." Her own fix: about 8 years ago she hired a coach for a year "and he kicked my [butt]. Since then we are debt free and started investing." A story version added: "You could have all kinds of money IQ, if you don't have a healthy money EQ... " and "Their money EQ is low." (The story's spoken track was an unrelated song and is ignored.)
+- **Where money lessons come from (story video, machine-read, partial).** We are raised with money lessons that are cultural, "the best our parents did because that's how they were raised," or shaped by the era (grandparents of the Depression), or by personality: how much risk, study and work we will take on. "There is no magical combination," and most people are paycheck to paycheck.
+- **Building for the kids (stories).** Back at the cabin after two weeks away from the kids, flights extended to finish the Airbnb: "here's what it takes to build, weld, and give them a future that we never had, to give them a childhood... at least they can each inherit a few houses." On screen: if the properties get paid off, "they could live off the rent." The fireplace is why she wanted the house; the couple keep the pace up past 2 a.m. and she assembles barstools while [[Duane]] works outside.
+- Skipped (Nov 28): the "I'm here to help" caption, room and bathroom shots, a nature-facts monologue that is a reshare of another creator, a handle-only photo story and the flight/shipment logistics.
+
 ## Quotes
 > "I love math! I love numbers! Cause it allows us to make a bottom line decision and not a feelings decision."
 
@@ -352,6 +360,10 @@ tags: [instagram, tiktok, passive-income, home-equity, captions, stories, tax-st
 
 > "An hour of your time is an hour of your life." ([Nov 27 Reel](https://www.instagram.com/reel/DgP3qY9TJDM/))
 
+> "It was scary at 1st. But then do it once and you do it again and now it's just what we do every year. We buy a house or 2." ([Nov 28 Reel](https://www.instagram.com/reel/DgSicC9zRHM/))
+
+> "EQ - is your relationship with money. What makes you take action, or holds you back. Even when you know what you are suppose to be doing." ([Nov 28 Reel](https://www.instagram.com/reel/DgS_XqQTg1J/))
+
 > "I'm not afraid of work. I just want all that work to build things we own, so we can spend our summers in Michigan with these exact people and let these houses pay for themselves." ([Nov 27 post](https://www.instagram.com/p/DgQfWRNTQKK/))
 
 > "I forgot half of this. Not because it didn't matter. Because I was already chasing the next thing." ([Nov 26 post](https://www.instagram.com/p/DgNkSdszSpQ/))
@@ -468,3 +480,6 @@ tags: [instagram, tiktok, passive-income, home-equity, captions, stories, tax-st
 - [[AI for Real Estate]] — Nov 27: ChatGPT has never built a business or held anyone accountable; real people plus a plan
 - [[GoGet'Em Community]] — Nov 27: Black Friday framing (invest in yourself), Business Gap Quiz deal ends Cyber Monday Nov 30
 - [[Gogo Bethke]] — Nov 27: cabin nearly done after 14-hour days, "build things we own," summers in Michigan with her people
+- [[Wealth Building]] — Nov 28: buying a house or two every year, Romanian money lessons to unlearn, money IQ vs. EQ
+- [[Mindset]] — Nov 28: your money EQ decides whether you act; a coach for a year, then debt free
+- [[Gogo Bethke]] — Nov 28: building houses the kids can inherit, back-to-back cabin days
