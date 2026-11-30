@@ -9,7 +9,7 @@ tags: [instagram, tiktok, passive-income, home-equity, captions, stories, tax-st
 
 # Instagram — 2026-11 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-11.md]] and [[Clippings/instagram/stories/2026-11.md]]. Covers 2026-11-01 to 2026-11-28 so far.
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-11.md]] and [[Clippings/instagram/stories/2026-11.md]]. Covers 2026-11-01 to 2026-11-29 so far.
 
 ## Key Takeaways
 
@@ -235,6 +235,12 @@ tags: [instagram, tiktok, passive-income, home-equity, captions, stories, tax-st
 - **Building for the kids (stories).** Back at the cabin after two weeks away from the kids, flights extended to finish the Airbnb: "here's what it takes to build, weld, and give them a future that we never had, to give them a childhood... at least they can each inherit a few houses." On screen: if the properties get paid off, "they could live off the rent." The fireplace is why she wanted the house; the couple keep the pace up past 2 a.m. and she assembles barstools while [[Duane]] works outside.
 - Skipped (Nov 28): the "I'm here to help" caption, room and bathroom shots, a nature-facts monologue that is a reshare of another creator, a handle-only photo story and the flight/shipment logistics.
 
+### Nov 29 — Nine things that built her wealth, and the last Airbnb supplies
+
+- **"Making more money ≠ selling more houses" ([Reel](https://www.instagram.com/reel/DgVZK47z-QL/)).** Story teaser: "Most Realtors think making more money = selling more houses. I can tell you that alone will never make you a millionaire." The caption lists nine things that worked: (1) who you market to matters, since "$100K house at 3% is $3,000 in commission - a $500K house at 3% is $15,000. The work is the same! The pay is different"; (2) a brokerage where she can do up to three personal transactions a year without collecting a commission, so they buy one or two houses a year and roll the commissions into down payment and closing costs; (3) her brokerage is publicly traded, so she earns stock saved for retirement; (4) the brokerage pays bonuses for bringing agents in: "For every capping agent it's an $8,000 bonus in the 1st year. After that it's about $1,400 per agent per year. 10 capping agents it's $80,000" (her figures); (5) she hired out paperwork: "While you doing paperwork you are not MAKING MONEY!"; (6) who you surround yourself with: her upline are "some of the smartest people in the real estate industry" and help her because "when I make money they make money," and they share stock and real estate investment ideas; (7) know and respect your hourly rate, hire everything out "from the laundry to my calendar," and only do money-making activities; (8) "being rich to me also means rich in LIFE and ACTIVITIES and FAMILY TIME," so she works Monday-Wednesday and lives four days a week; (9) trackers for everything: reach per month, email opens, money in and out, follow-up with everyone who "forgot to pay me." "My trackers have trackers." Closes with the "partner" call to action (comment "partner" to talk eXp and #teamgogo).
+- **Airbnb finishing touches (stories).** Target run for towels (the ordered ones won't arrive until Tuesday), taller pillows for "those of you tall pillow lovers" (they only own flat ones), a wood tray for the ottoman, decor and plastic cups for guests by the bonfire; then laundry, dishes and two nights there to try it out. A box drop-off made her feel bad about the landfill: "We single-handedly contributed so much to the landfill the last couple of weeks."
+- Skipped (Nov 29): a Samsung TV Instagram-Reels demo story.
+
 ## Quotes
 > "I love math! I love numbers! Cause it allows us to make a bottom line decision and not a feelings decision."
 
@@ -368,6 +374,12 @@ tags: [instagram, tiktok, passive-income, home-equity, captions, stories, tax-st
 
 > "I forgot half of this. Not because it didn't matter. Because I was already chasing the next thing." ([Nov 26 post](https://www.instagram.com/p/DgNkSdszSpQ/))
 
+> "Most Realtors think making more money = selling more houses. I can tell you that alone will never make you a millionaire." ([Nov 29 story](https://www.instagram.com/reel/DgVZK47z-QL/))
+
+> "Being rich to me also means rich in LIFE and ACTIVITIES and FAMILY TIME so I reduced my working days to Monday-Wednesday and everything gets done in those 3 days." ([Nov 29 Reel](https://www.instagram.com/reel/DgVZK47z-QL/))
+
+> "$100K house at 3% is $3,000 in commission - a $500K house at 3% is $15,000. The work is the same! The pay is different." ([Nov 29 Reel](https://www.instagram.com/reel/DgVZK47z-QL/))
+
 ## Wiki Pages Updated
 - [[Mindset]] — Nov 11: "we experience the life we focus on," unavailable on purpose, take the risk
 - [[AI for Real Estate]] — Nov 11: 42% search with AI, sites built by text for AEO/GEO
@@ -483,3 +495,7 @@ tags: [instagram, tiktok, passive-income, home-equity, captions, stories, tax-st
 - [[Wealth Building]] — Nov 28: buying a house or two every year, Romanian money lessons to unlearn, money IQ vs. EQ
 - [[Mindset]] — Nov 28: your money EQ decides whether you act; a coach for a year, then debt free
 - [[Gogo Bethke]] — Nov 28: building houses the kids can inherit, back-to-back cabin days
+- [[Wealth Building]] — Nov 29: nine-point wealth list (price-point math, personal transactions rolled into down payments, stock, upline advisors)
+- [[eXp Realty]] — Nov 29: three personal transactions a year, publicly traded stock, agent-bonus math, upline as free advisors
+- [[Productivity]] — Nov 29: hourly-rate hire-out and the Monday-Wednesday work week
+- [[Gogo Bethke]] — Nov 29: Airbnb finishing touches, "rich in life" four-day weekends

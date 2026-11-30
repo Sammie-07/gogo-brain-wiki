@@ -1081,3 +1081,6 @@ Three sources → index 407. (1) Nov 10 Circle call, NDA de-identified, raw not 
 
 ## [2026-11-29] ingest | Instagram captions and stories through 2026-11-28
 3 captions and 13 stories (2026-11-28 00:25 to 21:21 UTC). Extended Instagram — 2026-11; updated Wealth Building, Mindset, Gogo Bethke. Skipped room/bathroom shots, a reshared nature monologue, a song-audio story, flight logistics and a bare "I'm here to help" caption; "Dwayne" normalized to Duane; no Circle seat numbers. Restored gogo-brain/instagram-ingest.json (it had been committed empty) and set it to the last processed entry.
+
+## [2026-11-30] ingest | Instagram captions and stories through 2026-11-29
+1 caption and 4 stories (2026-11-29 18:00 to 20:36 UTC). Extended Instagram — 2026-11; updated Wealth Building, eXp Realty, Productivity, Gogo Bethke. Skipped a Samsung TV Reels demo story; "Dwayne" in a transcript not used; the $8,000/$1,400 agent-bonus figures kept as her own words; no Circle seat numbers.

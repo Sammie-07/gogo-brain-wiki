@@ -2,7 +2,7 @@
 type: entity
 tags: [organization, brokerage, real-estate]
 sources: ["[[teamgogo Training — eXpCon Tech Recap, eXp MCP Connectors and Halo AI Websites (Oct 2026)]]", "[[How to Eat an Elephant — 2026 Goals]]", "[[Let's Do Some Math Again]]", "[[How to Pick a Sponsor at eXp]]", "[[How Does Co-Sponsorship Work at eXp]]", "[[eXp Realty Has Changed My Life]]", "[[Gogopreneur — Your Network Is Your Net Worth (Episode 5)]]", "[[Leo Pareja — The CEO Who Never Had a Job]]", "[[eXp Realty Overview — Wine Not eXp Presentation (2025)]]", "[[Wine Not eXp — Monthly Presentation (February 2026)]]", "[[Wine Not eXp — Monthly Presentation (March 2026)]]", "[[Wine Not eXp — Monthly Presentation (April 2026)]]", "[[Agent Attraction — The Top 10 Tips (Gogo Bethke)]]", "[[Assumable Mortgages and AssumeList (Nora Simpson and Mike Lorino)]]", "[[Your Bookmarks Cheat Sheet (Kristy Waker and Rafael Mino)]]", "[[The Five Ingredients to Lead Nurture Success in Lofty (Adam Gillespie)]]", "[[Instagram — 2026-10 (Gogo Bethke)]]", "[[Instagram — 2026-11 (Gogo Bethke)]]"]
-updated: 2026-11-26
+updated: 2026-11-30
 ---
 
 # eXp Realty
@@ -229,6 +229,9 @@ Her recruiting pitch ties eXp to her own story: she joined in 2018, and once her
 
 ## "What's Your Cut? Zero." (Nov 16 2026 Instagram)
 Reel pitch to agents: "Not a penny of your commission... I'm not here to take a piece of what you earn. I'm here to help you earn MORE and build something BIGGER. You keep your commissions. I help you grow your business." She cites 1,700 agents already in #teamgogo. Source: [[Instagram — 2026-11 (Gogo Bethke)]].
+
+## Why She Stayed Wealthy at eXp (Nov 29 2026 Instagram)
+In a nine-point Reel ([link](https://www.instagram.com/reel/DgVZK47z-QL/)), Gogo credits her brokerage for four of her wealth levers: up to three personal transactions a year without collecting a commission (she rolls the commissions into down payments and closing costs), stock in a publicly traded company saved for retirement, bonuses for bringing agents in ("For every capping agent it's an $8,000 bonus in the 1st year. After that it's about $1,400 per agent per year," her figures, unverified), and an upline of experienced advisors who help because "when I make money they make money." Call to action: comment "partner" to talk eXp and #teamgogo. See [[Wealth Building]]. Source: [[Instagram — 2026-11 (Gogo Bethke)]].
 
 ## Related
 
