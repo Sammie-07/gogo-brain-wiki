@@ -9,7 +9,7 @@ tags: [instagram, tiktok, passive-income, home-equity, captions, stories, tax-st
 
 # Instagram — 2026-11 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-11.md]] and [[Clippings/instagram/stories/2026-11.md]]. Covers 2026-11-01 to 2026-11-29 so far.
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-11.md]] and [[Clippings/instagram/stories/2026-11.md]]. Covers 2026-11-01 to 2026-11-30.
 
 ## Key Takeaways
 
@@ -241,6 +241,14 @@ tags: [instagram, tiktok, passive-income, home-equity, captions, stories, tax-st
 - **Airbnb finishing touches (stories).** Target run for towels (the ordered ones won't arrive until Tuesday), taller pillows for "those of you tall pillow lovers" (they only own flat ones), a wood tray for the ottoman, decor and plastic cups for guests by the bonfire; then laundry, dishes and two nights there to try it out. A box drop-off made her feel bad about the landfill: "We single-handedly contributed so much to the landfill the last couple of weeks."
 - Skipped (Nov 29): a Samsung TV Instagram-Reels demo story.
 
+### Nov 30 — Instagram's rule change, a VA let go, an overseas eXp call, and Airbnb prep
+
+- **Instagram "changed their rules AGAIN" ([Reel](https://www.instagram.com/reel/DgYEOFnzU1b/), plus stories).** Her claim: Instagram does not like AI content, third-party automated posts or copy-and-paste, and "If you keep posting AI content, copy and paste your captions Instagram will punish you." She had hired a VA two weeks earlier to create and post content with AI and had to let her go that week. "So back to organic social media marketing." In a story: "the knowledge is in my head. Everything that I teach, I have achieved personally and I teach others minimum along the way." Companion Reel: "Learn to play the game / Play by the new rules / Be rewarded." The CTA (comment "2027") points to the last day of the Cyber Monday offer and the year of organic social media training in GoGet'Em Community.
+- **Overseas eXp conversation (story).** First Zoom call of the day was with a broker owner from another country thinking of bringing eXp to their market; she set up meetings with corporate. "eXp is the best place to be in real estate, guys... if you are not happy where you are at, or maybe you're happy but you know you can do better... Let's talk eXp." A story also promoted her blog post "How to Choose an eXp Realty Sponsor: 12 Questions to Ask" on gogobethke.com.
+- **Working on a long vacation (story).** Her travel laptop had not been used in years "because I said I'm never gonna work again on vacation, but this vacation is two and a half weeks long." Appointments had already been rescheduled about three times, so she could not move them again and ran a "never ending Zoom day" from the Airbnb. They flew home to Florida the next day.
+- **Running the Airbnb (Reel and stories).** "If u run an Airbnb it's very important that your supplies are just one click away to re-order. Tip of the day." Duane's point (story, "Dwayne" normalized): order linens from a store you can reorder from, and "order double plus one for the stains": one set in use, one set to swap in while the first is washed so cleaners don't wait on the dryer, and one extra for stains. They want bamboo sheets everywhere they stay ("we are bougie"). Towel counts per bathroom: big bathroom four large, two hand and two face towels; second bathroom two large, one hand, one face; extras in the drawers. New towels shed so much lint she stopped the dryer every 20 minutes to empty the tray. Last evening: assembling a TV dresser cabinet, "hide the cord behind the wall," lake Airbnb in Hartland, Michigan nearly ready.
+- Skipped (Nov 30): a Target-bill guessing giveaway and its winner announcement, Cyber Monday sale reminders (the $790 price matches the wiki), a reshare about Trump accounts for kids, a "dressiest I've been" photo, a blog-promo story with no speech, and poll and towel-lint banter.
+
 ## Quotes
 > "I love math! I love numbers! Cause it allows us to make a bottom line decision and not a feelings decision."
 
@@ -380,6 +388,10 @@ tags: [instagram, tiktok, passive-income, home-equity, captions, stories, tax-st
 
 > "$100K house at 3% is $3,000 in commission - a $500K house at 3% is $15,000. The work is the same! The pay is different." ([Nov 29 Reel](https://www.instagram.com/reel/DgVZK47z-QL/))
 
+> "If you keep posting AI content, copy and paste your captions Instagram will punish you." ([Nov 30 Reel](https://www.instagram.com/reel/DgYEOFnzU1b/))
+
+> "eXp is the best place to be in real estate, guys." ([Nov 30 story](https://www.instagram.com/stories/gogosrealestate/4041974961425802481))
+
 ## Wiki Pages Updated
 - [[Mindset]] — Nov 11: "we experience the life we focus on," unavailable on purpose, take the risk
 - [[AI for Real Estate]] — Nov 11: 42% search with AI, sites built by text for AEO/GEO
@@ -499,3 +511,7 @@ tags: [instagram, tiktok, passive-income, home-equity, captions, stories, tax-st
 - [[eXp Realty]] — Nov 29: three personal transactions a year, publicly traded stock, agent-bonus math, upline as free advisors
 - [[Productivity]] — Nov 29: hourly-rate hire-out and the Monday-Wednesday work week
 - [[Gogo Bethke]] — Nov 29: Airbnb finishing touches, "rich in life" four-day weekends
+- [[Social Media and Email Marketing]] — Nov 30: Instagram penalizing AI content, third-party posting and copy-paste; back to organic
+- [[AI for Real Estate]] — Nov 30: the VA hired to run AI content let go after Instagram's rule change
+- [[eXp Realty]] — Nov 30: overseas broker owner exploring eXp, "best place to be in real estate"
+- [[Gogo Bethke]] — Nov 30: two-and-a-half-week vacation with Zoom days, Airbnb supply system (double plus one)

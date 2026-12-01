@@ -1084,3 +1084,6 @@ Three sources → index 407. (1) Nov 10 Circle call, NDA de-identified, raw not 
 
 ## [2026-11-30] ingest | Instagram captions and stories through 2026-11-29
 1 caption and 4 stories (2026-11-29 18:00 to 20:36 UTC). Extended Instagram — 2026-11; updated Wealth Building, eXp Realty, Productivity, Gogo Bethke. Skipped a Samsung TV Reels demo story; "Dwayne" in a transcript not used; the $8,000/$1,400 agent-bonus figures kept as her own words; no Circle seat numbers.
+
+## [2026-12-01] ingest | Instagram captions and stories through 2026-12-01
+5 captions and 19 stories (2026-11-29 23:24 UTC to 2026-12-01 00:30 UTC). Extended Instagram — 2026-11, created Instagram — 2026-12; updated Social Media and Email Marketing, AI for Real Estate, eXp Realty, Gogo Bethke. Skipped a Target giveaway, Cyber Monday reminders, a Trump-accounts reshare and poll/towel banter; "Dwayne" normalized to Duane, "Chrissy" not used; no Circle seat numbers.
