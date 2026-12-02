@@ -1,8 +1,8 @@
 ---
 type: entity
 tags: [organization, community, real-estate]
-sources: ["[[Top Negotiation Objections in Real Estate (Austin Rankin, Curt Shewell and Leila Modetz, GoGetEm)]]", "[[ChatGPT Controlling Your Browser — Social Media, CRM and Paperwork (Nathan, GoGetEm)]]", "[[I Send One Email a Day]]", "[[How to Host Open Houses]]", "[[Where Are You At — Brand Tracker]]", "[[Creating Professional Headshots Using AI]]", "[[Same Photo Everywhere]]", "[[Same Username Everywhere]]", "[[Up to Date Bio]]", "[[Securing Your Domain]]", "[[Welcome to the GoGet'Em Community]]", "[[How to Convert More Clients With Email (Eben Pagan, GoGetEm)]]", "[[Instagram — 2026-10 (Gogo Bethke)]]", "[[Instagram — 2026-11 (Gogo Bethke)]]", "[[From TikTok Home Tours to Real Estate Leads (Nadia, GoGetEm)]]"]
-updated: 2026-11-28
+sources: ["[[Top Negotiation Objections in Real Estate (Austin Rankin, Curt Shewell and Leila Modetz, GoGetEm)]]", "[[ChatGPT Controlling Your Browser — Social Media, CRM and Paperwork (Nathan, GoGetEm)]]", "[[I Send One Email a Day]]", "[[How to Host Open Houses]]", "[[Where Are You At — Brand Tracker]]", "[[Creating Professional Headshots Using AI]]", "[[Same Photo Everywhere]]", "[[Same Username Everywhere]]", "[[Up to Date Bio]]", "[[Securing Your Domain]]", "[[Welcome to the GoGet'Em Community]]", "[[How to Convert More Clients With Email (Eben Pagan, GoGetEm)]]", "[[Instagram — 2026-10 (Gogo Bethke)]]", "[[Instagram — 2026-11 (Gogo Bethke)]]", "[[From TikTok Home Tours to Real Estate Leads (Nadia, GoGetEm)]]", "[[TikTok for Real Estate Agents (Liz Brown, GoGetEm)]]"]
+updated: 2026-12-02
 ---
 
 # GoGet'Em Community
@@ -114,6 +114,9 @@ Gogo pitched GoGet'Em as where agents get "your niche, your leads, your systems,
 
 ## Nov 10, 2026 training
 Faceless TikTok home tours with guest Nadia (Cape Coral relocation agent): one niche, batching, DM-to-email-to-CRM, $44K GCI in 2026. Gogo added price-point attraction and you-language hooks. See [[From TikTok Home Tours to Real Estate Leads (Nadia, GoGetEm)]].
+
+## Nov 17, 2026 training
+November's TikTok theme continued with guest Liz Brown: formats, seven videos per listing, TikTok Live, Edits and Repurpose.io. See [[TikTok for Real Estate Agents (Liz Brown, GoGetEm)]].
 
 ## Related
 

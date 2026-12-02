@@ -75,7 +75,8 @@ sources:
   - "[[Instagram — 2026-11 (Gogo Bethke)]]"
   - "[[The Circle Coaching — Year-End Tax Moves, Knowing Your Numbers and Delegating AI Setup (de-identified)]]"
   - "[[The Circle Coaching — Achievers Live in the Future, a Busy Producer's Agent Attraction System and a Grok Bot per VA (de-identified)]]"
-updated: 2026-11-30
+  - "[[The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]]"
+updated: 2026-12-02
 ---
 
 # Productivity
@@ -1046,6 +1047,9 @@ All her businesses run on Wi-Fi and social media, so a big share of her day is p
 
 ## 1,794 Hours a Week (Circle, Nov 2026)
 Gogo's capacity math: Kristy and seven full-time VAs, each with a Grok bot running around the clock, plus her own 5–10 hours ≈ 1,794 hours of work a week, against 40 for an average person. Her only fixed commitments are the Monday team meeting and the Circle call; she has no bot "because I don't actually do anything." At a high hourly rate, doing $5–20-an-hour work means "you're better off facing the corner and picking your nose for an hour." Source: [[The Circle Coaching — Achievers Live in the Future, a Busy Producer's Agent Attraction System and a Grok Bot per VA (de-identified)]].
+
+## Text Templates and Recorded SOPs (Circle, Nov 17 2026)
+Kristy's top three tools from production: bookmarks, keyboard shortcuts, the calendar. On iPhone the Wordboard app pastes a full templated message in one tap (her five-text welcome series for new #teamgogo agents). For SOPs, record yourself doing the task in Loom (~$8/month) while narrating and let it write the SOP; Grok's "teach" mode does the same. Gogo's own SOPs are too brand-specific to share, so build yours as you go. Source: [[The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]].
 
 ## Related
 

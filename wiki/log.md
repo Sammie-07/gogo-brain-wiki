@@ -1090,3 +1090,6 @@ Three sources → index 407. (1) Nov 10 Circle call, NDA de-identified, raw not 
 
 ## [2026-12-02] ingest | Instagram captions and stories through 2026-12-01
 0 captions and 2 stories (2026-12-01 03:24 to 13:44 UTC). Nothing added to the wiki: a toilet-lid-cover joke for lake-cabin Airbnb photos and a ShopMy "Lake Cabin" shopping-list promo (listing/logistics). Marker advanced only.
+
+## [2026-12-02] ingest | Circle Nov 17 (Kristy-led, de-identified), TikTok for Real Estate Agents (Liz Brown, GoGet'Em)
+Two sources → index 409. (1) Nov 17 Circle call, NDA de-identified, raw not retained (Google Drive; scratch copies deleted). Gogo absent; Kristy led a Q&A: AI stack and Grok costs, separate bot memories, AI-run operations, Claude vs ChatGPT for marketing, one brain via the Supabase API, Wordboard, Loom/Grok SOPs, written accountability. Updated AI for Real Estate, Productivity, Real Estate Teams, The Circle, Kristy Waker. Tech team member named only as "tech team"; member names and businesses left out. (2) GoGet'Em Nov 17 TikTok training with guest Liz Brown (Google Doc transcript): Social Media and Email Marketing, Personal Branding, GoGet'Em Community. Liz's personal, family and income details, attendee names and the listing address left out.
