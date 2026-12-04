@@ -139,7 +139,7 @@
 
 ---
 
-## Sources (409 ingested)
+## Sources (402 ingested)
 
 | Page                                            | Author       | Published  | Summary                                                                                      |
 | ----------------------------------------------- | ------------ | ---------- | -------------------------------------------------------------------------------------------- |
@@ -408,7 +408,7 @@
 | [[sources/Social Media Mastery Course Weeks 3 and 4 (Gogo Bethke)]] | Gogo Bethke | 2024-01-01 | Paid 4-week intensive. Week 3: tracking/numbers/GoHighLevel deep dive (one sub-account per business line, chaos-to-clarity transformation). Week 4 Q&A: Zapier delegation ("I know enough not to need to log in"), Romanian professor delegation principle, IG Stories under 60 seconds for reviews. |
 | [[sources/Agent to CEO — Expert Mentors Live 51 Minutes (John Kitchens)]] | John Kitchens | 2024-01-01 | 51-min framework: vision = core values + purpose + BHAG; machine mindset; theory of constraints; traffic/conversion/fulfillment; 8 stages of evolution; Roosevelt "Man in the Arena"; Hormozi value equation; imitate before innovate. |
 | [[sources/Speaking for 50K Per Engagement (Gary Cox)]] | Gary Cox | 2024-01-01 | Premium speaking business: sizzle reel as sales tool; closer mindset; "funny is money"; chunking content (3–5 ideas); testimonials; re-booking as easiest booking. |
-| [[wiki/sources/Time Blocks Scheduling and Productivity (Curt Shewell)]] | Kurt Shewell | 2024-01-01 | Red/yellow/green calendar zones; 4-day work week (8:30–11 new biz, 11–12 follow-up); open house Sunday + Monday follow-up; $100K→$400K income math through time protection. |
+| [[sources/Time Blocks Scheduling and Productivity (Curt Shewell)]] | Curt Shewell | 2024-01-01 | Red/yellow/green calendar zones; 4-day work week (8:30–11 new biz, 11–12 follow-up); open house Sunday + Monday follow-up; $100K→$400K income math through time protection. |
 | [[sources/Hiring Virtual Assistants (Maria Peskam)]] | Maria Peskam | 2024-01-01 | D×E=V formula (Desire×Execution=Value); four C's cloning (Content/Context/Criteria/Consequences); 10/80/10 delegation rule; GoGet'Em VA special $9,500/year; English+Spanish bilingual; hire for attitude, train for skill. |
 | [[sources/VA Pay Tutorial (Kristy Waker)]] | Kristy Waker | 2024-01-01 | Veem.com for free international VA payroll; master time sheet; salary vs. hourly decision; biweekly pay cadence. |
 | [[sources/Business Automation Framework (GoGetEm)]] | GoGet'Em Community | 2024-01-01 | Eliminate→Automate→Delegate in that order; four business pillars (lead gen/sales/delivery/throughput); "The Road Less Stupid"; 15-min daily thinking time; automation before delegation. |
