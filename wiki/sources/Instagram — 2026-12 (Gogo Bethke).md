@@ -4,12 +4,12 @@ original: ["[[Clippings/instagram/2026-12.md]]", "[[Clippings/instagram/stories/
 author: "[[Gogo Bethke]]"
 published: 2026-12-01
 ingested: 2026-12-01
-tags: [instagram, captions, stories, family, airbnb, duane]
+tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 ---
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-02 so far (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-04 so far (UTC).
 
 ## Key Takeaways
 
@@ -26,6 +26,19 @@ tags: [instagram, captions, stories, family, airbnb, duane]
 - **Two weeks at the lake cabin ([Reel](https://www.instagram.com/reel/Dgbi7BZRq3n/)).** She spent the last two weeks with Duane in Michigan setting up the lake cabin Airbnb: "Just him and I. Together all day every day working to build a life together. It's magical." The listing is coming soon.
 - Skipped (Dec 2): a Delta/Amex sky-miles giveaway Reel and story (promo), CBS Mornings "Trump accounts" and "Seeing Life Cinematically" reshares, and a ShopMy skincare-toner story (product link).
 
+### Dec 3 (UTC) — Muse as her personal AI assistant, and investment #8
+
+- **"My mind is blown" — building on Muse (stories).** Gogo says her team is logged into every AI platform she pays for (she lists Claude, ChatGPT and Grok, among others), but she wanted one AI that is "just my assistant" and that she can build the way she wants. After a Muse training the day before, she spent a Thursday afternoon (her no-work day, apart from the corporate meeting) building with it and says she built "so many things in three hours." What she built: a dashboard tracking her social posts, views, comments and DMs; a check that every DM got the right link and that her ManyChat keywords fire; a follow-up plan for 773 agents; and an 8 AM and 4 PM daily recap.
+- **The ManyChat leak it found.** Her "partner" keyword (agent attraction at eXp) was commented on over a thousand times in a year, but it was set up as a two-step flow (a message, then an "I'm in" button that delivered the scheduling link). By her count about 900 of the 1,000 never got the link. Muse fixed the messaging and now rechecks every Monday morning that the automations and keywords actually trigger and people get their messages.
+- **eXp follow-up on autopilot.** The follow-up plan has Muse check her and Duane's eXp dashboards (through the eXp MCP) to see whether each agent has already joined the team by other routes, and message only those who haven't, so interested agents land on her calendar.
+- **The 8 AM / 4 PM rhythm.** At 8 it tells her what to focus on and "who I need to sing happy birthday to"; at 4 it checks that emails and DMs are answered and nothing is outstanding, so she keeps a working hour with her team (they work until 5) in case something is pressing.
+- **Where she'll teach it.** She plans to teach the full system personally inside the GoGet'Em community ("you get to decide if you want to learn from me": GoGet'Em, #teamgogo, or coaching), and a later story asked "want to learn Muse hands on with me??"
+- **Investment #8: a lake cabin in Hartland, MI ([Reel](https://www.instagram.com/reel/DggJ-JozfJM/) and story).** "Investment number 8 for us" with Duane: a 3 bed, 2 bath, 1,200 sq ft lake cabin, just renovated. In the story the two walk through the deal: asking price $399,000, down to $379,000 when they found it; a 15-minute evening "iPhone light tour" because barely any bulbs worked; they bought it "pretty much for that fireplace"; the inspection turned up a lot of issues and at one point they were ready to walk away; they negotiated down to $310,000. The Reel's guess-the-renovation-cost contest is a giveaway (skipped).
+- Skipped (Dec 3): a makeup-routine Reel and story (product list), a fashion ShopMy story, an Amazon driver-tip reminder Reel and story, a repeat of the bathroom-rug Reel, a "Gracie..." image story and a short promo of the Dec 3 giveaway.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
+- [[AI for Real Estate]] — Dec 3: Gogo's Muse assistant build (dashboard, ManyChat keyword check, eXp follow-up, 8 AM/4 PM recaps)
+- [[Wealth Building]] — Dec 3: investment #8 lake cabin deal and negotiation
+- [[Gogo Bethke]] — Dec 3: Muse day, lake cabin purchase story

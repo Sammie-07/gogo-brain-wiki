@@ -1096,3 +1096,6 @@ Two sources → index 409. (1) Nov 17 Circle call, NDA de-identified, raw not re
 
 ## [2026-12-03] ingest | Instagram captions and stories through 2026-12-02
 3 captions and 7 stories (2026-12-02 00:37 to 17:21 UTC). Extended Instagram — 2026-12; updated Gogo Bethke and Real Estate Teams. Skipped a Delta/Amex sky-miles giveaway (Reel and story), CBS Mornings and cinematic-video reshares, and a ShopMy toner story; no Circle seat numbers.
+
+## [2026-12-04] ingest | Instagram captions and stories through 2026-12-04
+6 captions and 9 stories (2026-12-03 15:47 UTC to 2026-12-04 00:39 UTC). Extended Instagram — 2026-12; updated AI for Real Estate, Wealth Building, Gogo Bethke. Skipped makeup, fashion ShopMy, Amazon driver-tip and giveaway posts, a repeat rug Reel and a one-word image story; no Circle seat numbers.
