@@ -1099,3 +1099,6 @@ Two sources → index 409. (1) Nov 17 Circle call, NDA de-identified, raw not re
 
 ## [2026-12-04] ingest | Instagram captions and stories through 2026-12-04
 6 captions and 9 stories (2026-12-03 15:47 UTC to 2026-12-04 00:39 UTC). Extended Instagram — 2026-12; updated AI for Real Estate, Wealth Building, Gogo Bethke. Skipped makeup, fashion ShopMy, Amazon driver-tip and giveaway posts, a repeat rug Reel and a one-word image story; no Circle seat numbers.
+
+## [2026-12-04] ingest | #teamgogo Dec 2 training (Muse as a scheduled team)
+Google Doc transcript → index 409. Kristy hosted; guest Aaron (surname unconfirmed, first name only) on Muse; Nick Krem holiday Halo prompts; Jason Dupree mortgage minute; Gogo on security, pace and her Florida license + free part-time series. New entity page Muse. Updated AI for Real Estate, Productivity, Lead Generation, Personal Branding, Halo, Gogo Bethke, Kristy Waker, Nick Krem, Jason Dupree, #teamgogo. Attendee names, Aaron's prospects/recruits, email handles and family details left out; no standing-rule conflicts.

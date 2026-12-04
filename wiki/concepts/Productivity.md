@@ -76,7 +76,8 @@ sources:
   - "[[The Circle Coaching — Year-End Tax Moves, Knowing Your Numbers and Delegating AI Setup (de-identified)]]"
   - "[[The Circle Coaching — Achievers Live in the Future, a Busy Producer's Agent Attraction System and a Grok Bot per VA (de-identified)]]"
   - "[[The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]]"
-updated: 2026-12-02
+  - "[[teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]]"
+updated: 2026-12-04
 ---
 
 # Productivity
@@ -1050,6 +1051,9 @@ Gogo's capacity math: Kristy and seven full-time VAs, each with a Grok bot runni
 
 ## Text Templates and Recorded SOPs (Circle, Nov 17 2026)
 Kristy's top three tools from production: bookmarks, keyboard shortcuts, the calendar. On iPhone the Wordboard app pastes a full templated message in one tap (her five-text welcome series for new #teamgogo agents). For SOPs, record yourself doing the task in Loom (~$8/month) while narrating and let it write the SOP; Grok's "teach" mode does the same. Gogo's own SOPs are too brand-specific to share, so build yours as you go. Source: [[The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]].
+
+## "Start With One Job You Hate Doing Twice" (#teamgogo, Dec 2 2026)
+Guest Aaron's rule for handing work to an AI assistant ([[Muse]]): list everything that isn't a good use of your time, sort it into daily, weekly and per-task, then automate the repeat job you hate first. Keep your own hours for "signing new clients and putting in offers. Everything else is white noise." Ask for a start- and end-of-day report so you see what ran; "once you build it once, that's it." [[Gogo Bethke]] wants five-minute audio briefings rather than "17 pages"; [[Kristy Waker]] gets a morning digest of outstanding emails, invoices and priorities.
 
 ## Related
 

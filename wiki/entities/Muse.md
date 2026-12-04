@@ -1,0 +1,29 @@
+---
+type: entity
+tags: [organization, tool, ai, assistant, automation, meta]
+sources: ["[[teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]]", "[[Instagram — 2026-12 (Gogo Bethke)]]", "[[The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]]"]
+updated: 2026-12-04
+---
+
+# Muse
+
+Meta's AI personal-assistant app; by Dec 2026 the assistant [[Gogo Bethke]] chose as her one personal AI.
+
+## Overview
+Muse connects natively to Meta's apps (Instagram, Facebook, Messenger, WhatsApp) and to others through Zapier or a secure login link, then runs recurring jobs on a schedule: reports, DM handling, lead alerts, posting, follow-up. Gogo's team already used it alongside Claude, ChatGPT and a Grok bot per person (Nov 2026). On Dec 2 it was the #teamgogo training topic; on Dec 3 Gogo spent her no-work Thursday building on it ("Where have you been my whole life?").
+
+## Key Facts
+- **Cost:** about $20/month (guest Aaron's plan); referral links have given free use. Not available in every country.
+- **How to run it (Aaron, Dec 2):** "I don't use Muse as a chatbot. I run it as a scheduled team." List the work that isn't worth your time, "start with one job you hate doing twice," approve every reply ("Nothing goes without my green light"), and ask for start- and end-of-day reports. Roll it out slowly.
+- **Accounts:** one Muse per phone number unless you sign up with email; one login per personal Facebook profile manages every page and Instagram account under it. Multiple social logins need time-slotted instructions.
+- **Limits:** WhatsApp logs out silently and can't read group chats yet (forward a message to make it a task); ManyChat is still better for comment-keyword triggers.
+- **Security:** give it its own email, keep banking on an email it can't reach, use two-step login, share one Drive folder rather than the whole Drive. Gogo routes all password resets to a private account only she and [[Kristy Waker]] can open.
+- **Team split ([[Kristy Waker]]):** Muse is the personal/executive assistant; Claude is for building big tools.
+- **Gogo's prompt:** ask it "what would you do in my position" for a concrete weekly goal (3 buyers at $500K, 3 sellers at $1M), then have it set up the plan.
+
+## Related
+- [[AI for Real Estate]]
+- [[Productivity]]
+- [[Lead Generation]]
+- [[Halo]]
+- [[#teamgogo]]

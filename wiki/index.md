@@ -102,6 +102,7 @@
 | [[entities/Nathan (Synthetic Echo podcast)]] | Former Toronto-area broker turned AI educator; GoGet'Em guest on browser-controlling AI agents; Grok bot-team course. |
 | [[entities/Leila Modetz]]       | Michigan agent; GoGet'Em negotiation panelist; value-stacking 3% fee, weekly seller updates, buyer-gap conversation up front. |
 | [[entities/Audrey Van Zee]]     | HeyGen community leader; Oct 2026 Open to the Public on AI avatar videos (three-part avatar, neutral filming, Video Agent + AI Studio, always disclose AI). |
+| [[entities/Muse]] | Meta's AI personal-assistant app; Gogo's one personal AI from Dec 2026. Run it as a scheduled team (one hated job first, approve every reply, daily reports); security: own email, one Drive folder. |
 | [[entities/Vija Williams]] | Realtor.com Chief Growth Officer; Nov 2026 #teamgogo training on cash-offer seller leads (first call to last opinion, golden minute, respond-to-the-request opener, multiple exits). |
 
 ---
@@ -138,7 +139,7 @@
 
 ---
 
-## Sources (408 ingested)
+## Sources (409 ingested)
 
 | Page                                            | Author       | Published  | Summary                                                                                      |
 | ----------------------------------------------- | ------------ | ---------- | -------------------------------------------------------------------------------------------- |
@@ -543,6 +544,7 @@
 | [[sources/teamgogo Training — Melissa Albert Builds a Seller Lead Website by Text with Halo (Nov 2026)]] | Gogo Bethke | 2026-11-11 | Melissa Albert builds a seller site by texting Halo (<1 hour, 95 AEO out of the box; Canva PDF for branding; 30-min single-property site → two leads); Nick Krem: AI as a referral network (74% trust AI over best friend), ChatGPT business profiles, listing sites (\$99 once, blog 3×/week) as SEO portfolios; Halo + GoHighLevel "you still need both"; Gogo: VA sets up tools, review every auto-post, never give guides away, ideal-client keywords; Jason Dupree on rates and buydowns; eXp Hub, map, main chat housekeeping; the Tampa shipping-business story. |
 | [[sources/The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]] | Kristy Waker | 2026-11-17 | **NDA de-identified (raw not retained).** Kristy-led Q&A (Gogo absent): team AI stack (Claude, ChatGPT, Muse, a Grok bot per person), Grok bots keep separate memories, Grok cost ceiling (\$130 → \$260/month), AI-run operations (email + calendar + Zoom notes + Trello, QuickBooks reconciliation), Claude for planning vs ChatGPT for visuals, one brain via the Supabase API, Wordboard text templates, Loom/Grok-teach SOPs, written requirements + Friday tracker reviews, ChatGPT business profiles; members get one hour a month with Gogo's team. |
 | [[sources/TikTok for Real Estate Agents (Liz Brown, GoGetEm)]] | GoGet'Em Community | 2026-11-17 | Guest Liz Brown: TikTok is where strangers find you; formats (thought videos, comment replies, stitches, local-business features, map videos, text hooks → scripts); seven videos per listing; TikTok Live as "the most important play"; Edits versions + Repurpose.io; ManyChat needs a business account; "you become the brand"; market statewide; Gogo once told her TikTok was a waste of time. |
+| [[sources/teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]] | #teamgogo | 2026-12-02 | Kristy-hosted: guest Aaron runs Muse "as a scheduled team" (one job you hate doing twice, approval gate, daily reports, Monday contact sweep, sphere/old-lead reactivation, landlord group); AI security (own email, scope one Drive folder); Nick's holiday Halo prompts and Gogo's "be the local source"; Jason Dupree rates ~7.25%; Gogo's Florida license and free part-time six-figure series for #teamgogo. |
 
 ---
 
