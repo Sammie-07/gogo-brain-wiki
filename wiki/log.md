@@ -1105,3 +1105,6 @@ Google Doc transcript → index 409. Kristy hosted; guest Aaron (surname unconfi
 
 ## [2026-12-04] lint | Source count corrected 409 → 402
 Recounted wiki/sources (402 pages) against index rows: every page has exactly one row, no orphans or duplicates. The header had drifted upward by +7 over past ingests (counts bumped without a matching new row). Also normalized the Time Blocks row's link from wiki/sources/ to sources/ and its author to the canonical Curt Shewell.
+
+## [2026-12-05] ingest | Instagram captions and stories through 2026-12-04
+2 captions and 10 stories (2026-12-04 19:31 to 23:17 UTC). Extended Instagram — 2026-12; updated Gogo Bethke, Mindset, Real Estate Teams. Skipped name-only and no-text image stories, a worship-song clip (noted only as shared), and a repeat Botox story; no Circle seat numbers.
