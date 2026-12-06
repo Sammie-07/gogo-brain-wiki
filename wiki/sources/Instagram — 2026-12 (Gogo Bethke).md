@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-04 so far (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-06 so far (UTC).
 
 ## Key Takeaways
 
@@ -43,6 +43,13 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **Why she loves Botox ([Reel](https://www.instagram.com/reel/Dgi0xiFzDhH/)).** Answering a follower question, "Do I love #botox lol. I think they invented it for me." Her reasoning: she thinks constantly and spends "a lot of time in my head," which leaves a squinting, serious resting face that shows up in candid photos ("I totally look like I'm mad. I don't like that feeling. I'm really a very happy-go-lucky kind of person"). Botox lifts her eyebrows so she looks happy and young. She turns 45 on December 27.
 - Skipped (Dec 4 evening): name-only and tag-only image stories, a beach-bar photo story with no text, a pure selfie clip with no speech, and a repeat of the Botox story.
 
+### Dec 5 (UTC) — Why the brokerage you choose matters, and Coby at the bait shop
+
+- **"Kill multiple birds with one stone" — a recruiting call on a family walk (stories).** She took the whole family on a 5K in the midday Florida heat and took a call during it with two top-producing agents (one with 33 transactions this year, one with 24) who are moving to eXp and #teamgogo. Her pitch: eXp pays you to be there at year-end, because the $16,000 you pay in comes back to you in company stock once you cap; the 24-transaction agent needs only a few more to reach ICON (she put it at four more) and she says she can help close those from referrals; and eXp now gives an **$8,000 bonus** for every capping agent you bring who caps in their first year. Her illustration: each of those agents had dozens of agents on the other side of their deals, so if ten of them came over "that's $80,000 in the first year just in revenue share," plus they earn their cap back on the way to ICON. Not everyone will join, she notes ("some might already be with eXp"), but "this is why it's so important to what brokerage you work at."
+- **Coby at the bait shop ([[Coby]], @tremor.coby).** On a Dunedin, Florida outing she snapped a photo of Coby working the live bait at a fishing/tackle shop ("He loves to fish and working in a bait/tackle shop he loves") and joked she "literally had to chase him around the store for a photo." Her spoken aside on the drive: "Working the live bait like a real Florida boy now." A same-day clip has her and Duane trading fishing banter (garbled, not quoted).
+- **Muse, from a team member's mouth.** A team member's story thanks Gogo and says that, although "technology is not my thing," she has been "obsessed" with Muse since trying it the day before and it is "keeping me organized and on time." Gogo promoted a Tuesday live Muse training (included in GoGet'Em membership); logistics skipped. See [[Muse]].
+- Skipped (Dec 5): a Delta sky-miles guess-the-miles giveaway (promo), a signed-book story from a friend's father, a birthday shoutout, a member-results reshare of a community member's DMs (not Gogo's words, names a private individual), a story with no text, and a restaurant-dinner tag.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -52,3 +59,5 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Gogo Bethke]] — Dec 4 evening: beach gratitude, $200 arrival to $821K 2026 wages, Botox and turning 45
 - [[Mindset]] — Dec 4: "your reality can be bigger than your dreams"
 - [[Real Estate Teams]] — Dec 4: $821,000 in team wages year to date
+- [[Co-Sponsorship and Agent Attraction System]] — Dec 5: the "brokerage matters" pitch ($16K cap returned in stock, $8,000 first-year-cap bonus, $80K revenue-share illustration)
+- [[Gogo Bethke]] — Dec 5: family 5K recruiting call; Coby working at a bait shop

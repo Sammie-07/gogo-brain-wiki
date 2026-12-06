@@ -1108,3 +1108,6 @@ Recounted wiki/sources (402 pages) against index rows: every page has exactly on
 
 ## [2026-12-05] ingest | Instagram captions and stories through 2026-12-04
 2 captions and 10 stories (2026-12-04 19:31 to 23:17 UTC). Extended Instagram — 2026-12; updated Gogo Bethke, Mindset, Real Estate Teams. Skipped name-only and no-text image stories, a worship-song clip (noted only as shared), and a repeat Botox story; no Circle seat numbers.
+
+## [2026-12-06] ingest | Instagram captions and stories through 2026-12-06
+0 captions and 13 stories (2026-12-05 17:46 to 2026-12-06 01:32 UTC). Extended Instagram — 2026-12; updated Gogo Bethke, Co-Sponsorship and Agent Attraction System. Skipped Delta miles giveaway, reshared member DMs, name/tag-only image stories; no Circle seat numbers.

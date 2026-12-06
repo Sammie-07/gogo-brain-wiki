@@ -1,8 +1,8 @@
 ---
 type: concept
 tags: [agent-attraction, co-sponsorship, revenue-share, exp-realty, teams, real-estate-math, lead-generation]
-sources: ["[[The Circle Coaching — Team Accountability and Firing, Team Profitability, AI Agents and Idea Pipelines, and Stage CTAs (de-identified)]]", "[[Top Negotiation Objections in Real Estate (Austin Rankin, Curt Shewell and Leila Modetz, GoGetEm)]]", "[[teamgogo Training — eXpCon Tech Recap, eXp MCP Connectors and Halo AI Websites (Oct 2026)]]", "[[The Circle Coaching — AI Search Optimization, ManyChat Keyword Funnels, One Website per Money Maker and No-Flyer Personal Branding (de-identified)]]", "[[The Circle Coaching — Handling Criticism at the Top, Agent Attraction Targeting, Three-Tier Product Ladders and Burnout-Proof Scheduling (de-identified)]]", "[[CoWithGogo — The Co-Sponsor System and the Agent-Attraction Website (Gogo Bethke)]]", "[[How Does Co-Sponsorship Work at eXp]]", "[[The Circle Coaching — Post-Close Farming, Sponsor Onboarding and Brand Naming (de-identified)]]", "[[The Circle Coaching — Agent-Attraction Video, Enrollment Calls, Speaking and Team Leadership (de-identified)]]", "[[The Circle Coaching — Peer-Led Calls, the Attraction Page, Downline Community and Delegation Rules (de-identified)]]", "[[Instagram — 2026-10 (Gogo Bethke)]]", "[[Instagram — 2026-11 (Gogo Bethke)]]", "[[The Circle Coaching — Achievers Live in the Future, a Busy Producer's Agent Attraction System and a Grok Bot per VA (de-identified)]]"]
-updated: 2026-11-27
+sources: ["[[The Circle Coaching — Team Accountability and Firing, Team Profitability, AI Agents and Idea Pipelines, and Stage CTAs (de-identified)]]", "[[Top Negotiation Objections in Real Estate (Austin Rankin, Curt Shewell and Leila Modetz, GoGetEm)]]", "[[teamgogo Training — eXpCon Tech Recap, eXp MCP Connectors and Halo AI Websites (Oct 2026)]]", "[[The Circle Coaching — AI Search Optimization, ManyChat Keyword Funnels, One Website per Money Maker and No-Flyer Personal Branding (de-identified)]]", "[[The Circle Coaching — Handling Criticism at the Top, Agent Attraction Targeting, Three-Tier Product Ladders and Burnout-Proof Scheduling (de-identified)]]", "[[CoWithGogo — The Co-Sponsor System and the Agent-Attraction Website (Gogo Bethke)]]", "[[How Does Co-Sponsorship Work at eXp]]", "[[The Circle Coaching — Post-Close Farming, Sponsor Onboarding and Brand Naming (de-identified)]]", "[[The Circle Coaching — Agent-Attraction Video, Enrollment Calls, Speaking and Team Leadership (de-identified)]]", "[[The Circle Coaching — Peer-Led Calls, the Attraction Page, Downline Community and Delegation Rules (de-identified)]]", "[[Instagram — 2026-10 (Gogo Bethke)]]", "[[Instagram — 2026-11 (Gogo Bethke)]]", "[[The Circle Coaching — Achievers Live in the Future, a Busy Producer's Agent Attraction System and a Grok Bot per VA (de-identified)]]", "[[Instagram — 2026-12 (Gogo Bethke)]]"]
+updated: 2026-12-06
 ---
 
 # Co-Sponsorship and the Agent-Attraction Website System
@@ -164,6 +164,13 @@ After a post-sponsorship call, Gogo shared that an eXp business partner in New J
 - **Agent attraction posts on fixed days** with a 9 AM reminder; the team pre-creates and schedules some, and posts for you if you're at a closing. Gogo started with one attraction post a week while she needed commissions and added more as rev share grew; posts "are out there forever."
 - **Don't "eXp all over them."** Play it cool, call switching "a big decision," and text your booking link so they watch your page's videos and book the call. That's the natural second step.
 Source: [[The Circle Coaching — Achievers Live in the Future, a Busy Producer's Agent Attraction System and a Grok Bot per VA (de-identified)]].
+
+## Why the Brokerage Matters — Gogo's Dec 2026 Pitch
+Told in a Dec 5 story after a call with two top producers (33 and 24 transactions this year) who are moving to eXp:
+- **Earn the cap back.** The $16,000 cap you pay in returns as company stock when you cap, so "eXp pays you to be here" at year-end.
+- **Get to ICON.** An agent a few transactions short of ICON can be helped there with referrals.
+- **The $8,000 bonus.** eXp now pays $8,000 per agent you bring who caps in their first year (Gogo's own statement, supersedes the earlier "unverified" note).
+- **The math is on the other side of every deal.** Each transaction has another agent on the other side; if ten recruits came over, "that's $80,000 in the first year just in revenue share." Not all will join, but the brokerage choice compounds. See [[Instagram — 2026-12 (Gogo Bethke)]].
 
 ## Related
 
