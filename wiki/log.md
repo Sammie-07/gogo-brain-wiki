@@ -1111,3 +1111,6 @@ Recounted wiki/sources (402 pages) against index rows: every page has exactly on
 
 ## [2026-12-06] ingest | Instagram captions and stories through 2026-12-06
 0 captions and 13 stories (2026-12-05 17:46 to 2026-12-06 01:32 UTC). Extended Instagram — 2026-12; updated Gogo Bethke, Co-Sponsorship and Agent Attraction System. Skipped Delta miles giveaway, reshared member DMs, name/tag-only image stories; no Circle seat numbers.
+
+## [2026-12-07] ingest | Instagram captions and stories through 2026-12-06
+1 caption and 4 stories (2026-12-06 03:14 to 17:58 UTC). Extended Instagram — 2026-12; updated Gogo Bethke. Skipped a lanai-furniture link promo and a tag-only story; no Circle seat numbers.
