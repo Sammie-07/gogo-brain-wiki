@@ -1114,3 +1114,6 @@ Recounted wiki/sources (402 pages) against index rows: every page has exactly on
 
 ## [2026-12-07] ingest | Instagram captions and stories through 2026-12-06
 1 caption and 4 stories (2026-12-06 03:14 to 17:58 UTC). Extended Instagram — 2026-12; updated Gogo Bethke. Skipped a lanai-furniture link promo and a tag-only story; no Circle seat numbers.
+
+## [2026-12-08] ingest | Instagram captions and stories through 2026-12-08
+3 captions and 13 stories (2026-12-07 00:08 to 2026-12-08 01:00 UTC). Extended Instagram — 2026-12; updated Gogo Bethke, The Circle. Skipped greeting clips, no-text and sign-fragment image stories; no Circle seat numbers.

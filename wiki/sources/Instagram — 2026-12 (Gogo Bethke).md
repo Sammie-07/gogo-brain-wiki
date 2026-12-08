@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-06 (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-08 (UTC).
 
 ## Key Takeaways
 
@@ -58,6 +58,21 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **Sunday confession (story).** She shared a spoken Sunday-morning confession: "I boldly confess my mind is alert, my heart is receptive. I will never be the same", asking to receive "the living seed of the Word of God." The on-screen text opens "This is my Bible. I am what it says I am. I have what it says I have. I can do what it says I can do." It appears to be a prayer she reads along with rather than her own composition, so it is noted as part of her Sunday routine, not as her teaching.
 - Skipped (Dec 6): a bathroom-stop tag story with a friend.
 
+### Dec 7 (UTC) — Same Monday every Monday, a coaching client shadows her for a day, and year-end reviews
+
+- **"Every Monday is the same Monday" ([post](https://www.instagram.com/p/DgpiWt-G3HP/)).** "I do the same boring schedule no matter what… Every Monday is the same Monday!! Meeting after meeting even if I just made a 1/4 m a month. Consistency is where it's at. Hate to break it to you…" Her pitch: you need help setting up systems and hiring the right people "so you can have a LIFE, and stay consistent." The call to action was a "circle" comment keyword (no capacity figure given; nothing recorded).
+- **A coaching client job-shadows her for a day ([post](https://www.instagram.com/p/Dgqj-Mkm7j6/), stories).** Coaching clients can spend a day with her. The client arrived around 8 am, met her house assistants, then sat in on Monday's back-to-back Zoom calls with the team "for all the businesses," joined a mid-day walk and Q&A, and watched Gogo and her Director of Operations build out next year's course, "How to make 6 digits as a Realtor, working part time hours." Story caption: "When a coaching client shadows me, they can ask me absolutely anything cause they need to know the good, bad and the ugly and see it in action." Shadowing clients are under an NDA, "so information is for their ears only." Her reason: "nothing teaching me better then seeing something/ someone in action," a lesson she dates to a visit to a very famous person's house, where one answer from their chef "changed my life, cause I realized how small I was thinking." Her hope for the client: that she "went home with her mind blown," seeing "opportunity how to see her life up."
+- **Year-end employee evaluations (stories).** Spoken that morning: "At the end of the year, I always have a 15-minute meeting with each of my employees just to see how their year was, what they love about their job, what they would change about their job, would they switch something with somebody on the team." About eight that day back to back, the rest the following week because some team members were on vacation.
+- **Client result teaser (story).** On-screen: "10 buy sides. 2 under contract. $2.9M in volume. in a month. And she told me she was drowning." (a coaching client, unnamed).
+- **The bio she posted again ([post](https://www.instagram.com/p/DgqATOKTLK9/), story).** A re-introduction story card: "Hi, I'm Gogo Bethke! Welcome here! Serial Entrepreneur, Realtor®, Boy Mom, Hungarian by Blood, American by Choice, Proud December Capricorn, Happily Married for 23+ Years, Old English Bulldog Parent." Caption: "Let me introduce myself AGAIN… Kind of a BIG deal 😜🙋🏼‍♀️ Just kidding! Tell me about you!"
+- **Duane in the kitchen (stories).** A late-night pair of clips of Duane ("Taking a video of him taking a video… @the_bass_guru") cooking, with Gogo's lines "You can make anything delicious" and "How do you do it all?" (spoken words lightly garbled; paraphrased only).
+- Skipped (Dec 7): a plant-gift hello clip, "Good morning" greeting clips, and a photo story of a woman with a bulldog (no text).
+
+### Dec 8 (UTC, early) — Lost sense of smell
+
+- **"I want it back" (story).** On-screen: "I had Covid in 2019. Lost my smell. Got it back. Lost it again years after. And had not had it for prob 2-3 years now. It's getting annoying and I miss GOOD smells. Like perfumes and food." She asked followers for advice. (Context: in November she reported the smell briefly returning after UPW.)
+- Skipped (Dec 8): two street-sign photo stories (text fragments only).
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -70,3 +85,5 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Co-Sponsorship and Agent Attraction System]] — Dec 5: the "brokerage matters" pitch ($16K cap returned in stock, $8,000 first-year-cap bonus, $80K revenue-share illustration)
 - [[Gogo Bethke]] — Dec 5: family 5K recruiting call; Coby working at a bait shop
 - [[Gogo Bethke]] — Dec 6: Sunday church at home on the lanai, 2027 goal to attend church in person, a reason for the Florida move
+- [[Gogo Bethke]] — Dec 7-8: same-Monday consistency, client shadow day, year-end employee reviews, bio card, smell-loss ask
+- [[The Circle]] — Dec 7: client shadow day under NDA, "consistency" pitch
