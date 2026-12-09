@@ -73,6 +73,12 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **"I want it back" (story).** On-screen: "I had Covid in 2019. Lost my smell. Got it back. Lost it again years after. And had not had it for prob 2-3 years now. It's getting annoying and I miss GOOD smells. Like perfumes and food." She asked followers for advice. (Context: in November she reported the smell briefly returning after UPW.)
 - Skipped (Dec 8): two street-sign photo stories (text fragments only).
 
+### Dec 8 (UTC, daytime) — Teaching Muse as a free assistant, and "27 VAs to 6"
+
+- **Muse as a free personal assistant ([Reel](https://www.instagram.com/reel/DgsKXxBz8c7/), [Reel](https://www.instagram.com/reel/Dgsd-EXTeN1/), stories).** She taught it live at 1 PM ET in the GoGet'Em Community (members: "this is INCLUDED as ALWAYS", and every training is recorded in the app). Her hook: "At some point, just a few years ago I had 27 VAs at once. We made $2M that year. Now I have 6 and we make the same amount." For anyone who can't afford an assistant, or doesn't want to work with humans again, she said you can set up Muse "for free": she built hers "literally with my morning coffee in 20 minutes," and it sends reminders every morning at 8 and every day at 4. Story title card: "4 things I'd set up in Muse in December to have a FREE personal assistant in 2027."
+- **What she showed (stories).** An assistant that "runs your life on everything Google" (calendars and more), builds and tracks DMs and responds to them, plus two boards she built. (1) A "what should I post" board, for when "my inspiration runs dry": she told it her three money makers are the Team Gogo family, the GoGet'Em Community and the Circle, and that she wants to grow Instagram to 500,000; it turns every idea or note into carousel, Reel, post and story ideas in a visual format, because "my brain does not work, this is not content for me. I can't visualize how to turn this idea into content." (2) A dashboard that "looks like a stock trading dashboard": followers, what is and isn't working and why, YouTube, shop and app. Her honest pitch for charging for the training: "I have teenage boys and they eat like food's going out of style and I have bills… I'm going to teach you how to set up MUSE for free."
+- Skipped (Dec 8): a Mike Tyson quote card, reshared member posts and screenshots, a lunch/food tag story, a #teamgogo promo by another speaker, restaurant stories (a server's toast tale; tag-only clips) and a no-text image.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -87,3 +93,6 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Gogo Bethke]] — Dec 6: Sunday church at home on the lanai, 2027 goal to attend church in person, a reason for the Florida move
 - [[Gogo Bethke]] — Dec 7-8: same-Monday consistency, client shadow day, year-end employee reviews, bio card, smell-loss ask
 - [[The Circle]] — Dec 7: client shadow day under NDA, "consistency" pitch
+- [[AI for Real Estate]] — Dec 8: teaching Muse as a free assistant (what-to-post board, stock-style dashboard, 8 AM/4 PM reminders)
+- [[Real Estate Teams]] — Dec 8: 27 VAs to 6 at the same $2M
+- [[Gogo Bethke]] — Dec 8: teenage-boys line, three money makers, 500K Instagram goal
