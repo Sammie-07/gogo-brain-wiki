@@ -79,6 +79,13 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **What she showed (stories).** An assistant that "runs your life on everything Google" (calendars and more), builds and tracks DMs and responds to them, plus two boards she built. (1) A "what should I post" board, for when "my inspiration runs dry": she told it her three money makers are the Team Gogo family, the GoGet'Em Community and the Circle, and that she wants to grow Instagram to 500,000; it turns every idea or note into carousel, Reel, post and story ideas in a visual format, because "my brain does not work, this is not content for me. I can't visualize how to turn this idea into content." (2) A dashboard that "looks like a stock trading dashboard": followers, what is and isn't working and why, YouTube, shop and app. Her honest pitch for charging for the training: "I have teenage boys and they eat like food's going out of style and I have bills… I'm going to teach you how to set up MUSE for free."
 - Skipped (Dec 8): a Mike Tyson quote card, reshared member posts and screenshots, a lunch/food tag story, a #teamgogo promo by another speaker, restaurant stories (a server's toast tale; tag-only clips) and a no-text image.
 
+### Dec 9 (UTC) — Home alone for the first time in years
+
+- **"I'm never alone" ([Reel](https://www.instagram.com/reel/DgvIlHuT0Jc/) and story).** She listed who is always around her: a personal assistant, house assistant, chef, cleaning lady, pool guy, landscapers, kids, husband, clients. Dec 9 was "the 1st day in a very loooooooooooong time that I'm not surrounded by another human" (a dog doesn't count). On-screen in the story: "I'm happy cause I'm home alone 1st time in like 8+ years." She links it to posting less in stories: "I used to do so much more content in my stories. But because I'm always with people I do less."
+> There is beauty in being alone and I freaking miss it!!!
+- She won't have a house assistant for a few weeks: "Laundry might grow to the ceiling. My house might not be as immaculate as I like it, but hey… I'll be FREE!!" and "I never knew how much I missed it."
+- Skipped (Dec 9): a story screenshot of an eXp "new applicant named you as a sponsor" notification (announcement only).
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -96,3 +103,4 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[AI for Real Estate]] — Dec 8: teaching Muse as a free assistant (what-to-post board, stock-style dashboard, 8 AM/4 PM reminders)
 - [[Real Estate Teams]] — Dec 8: 27 VAs to 6 at the same $2M
 - [[Gogo Bethke]] — Dec 8: teenage-boys line, three money makers, 500K Instagram goal
+- [[Gogo Bethke]] — Dec 9: home alone for the first time in years, craving solitude, always surrounded by help
