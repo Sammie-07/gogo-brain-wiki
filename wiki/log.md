@@ -1123,3 +1123,6 @@ Recounted wiki/sources (402 pages) against index rows: every page has exactly on
 
 ## [2026-12-10] ingest | Instagram captions and stories through 2026-12-10
 1 caption and 2 stories (2026-12-09 04:48 to 17:44 UTC). Extended Instagram — 2026-12; updated Gogo Bethke. Skipped an eXp sponsor-notification screenshot story; no Circle seat numbers.
+
+## [2026-12-11] ingest | Instagram captions and stories through 2026-12-10
+2 captions and 4 stories (2026-12-09 18:30 to 2026-12-10 05:46 UTC). Extended Instagram — 2026-12; updated Gogo Bethke, Mindset, Co-Sponsorship and Agent Attraction System. Skipped a promo poll story and a nail-appointment story; no Circle seat numbers.

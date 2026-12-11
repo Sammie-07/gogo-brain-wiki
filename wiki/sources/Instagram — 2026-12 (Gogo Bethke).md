@@ -86,6 +86,15 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - She won't have a house assistant for a few weeks: "Laundry might grow to the ceiling. My house might not be as immaculate as I like it, but hey… I'll be FREE!!" and "I never knew how much I missed it."
 - Skipped (Dec 9): a story screenshot of an eXp "new applicant named you as a sponsor" notification (announcement only).
 
+### Dec 9 evening to Dec 10 (UTC) — Rolex promise, $200 decision, "figuring it out entertains me"
+
+- **Rolex pay-it-forward ([Reel](https://www.instagram.com/reel/DgvcF3aPySX/)).** When she joined eXp in 2018 she told her sponsor she would bring 100 agents; "Nobody had ever done it. He promised me a Rolex if I actually pulled it off. I pulled it off. And he kept his word." Now: any agent she personally sponsors who brings 100 personally sponsored agents to eXp gets a Rolex from her, "Just like someone did for me." One of her sponsored agents did it in 2022, faster than she did, and the Reel shows the moment she opened the watch.
+> I always keep my promises. And I cannot wait to see who I buy the next one for.
+- **"$200 does not buy comfort. It buys a decision." ([post](https://www.instagram.com/p/DgvvWCvD6PH/)).** She came to the US with $200 and built a multi-million-dollar real estate business, "Not overnight, and not by waiting to feel ready." She is sharing the real lessons on the way to 500,000 followers in 2027 for "someone reading this [at] their own $200 moment": "starting small is still starting."
+- **Curt Shewell trains #teamgogo (story).** Her eXp sponsor trained the weekly #teamgogo call on how he built his 4,000-agent organization.
+- **Self-knowledge via ChatGPT (story, Dec 10).** She asked ChatGPT to "tell me something I might not realize about myself." The answer she shared: the moment she figures something out she wants to teach others, which she has turned into multiple businesses; even with $100 million in the bank she would still get excited about a new technology, figure out how to monetize it and teach it, "Because figuring shit out genuinely entertains you." Her challenge may be learning to enjoy something without turning it into a business; she asked followers when they last picked up a hobby without thinking about monetizing it.
+- Skipped (Dec 9): a GoGet'Em Community content poll story (promo), a nail-appointment story.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -104,3 +113,6 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Real Estate Teams]] — Dec 8: 27 VAs to 6 at the same $2M
 - [[Gogo Bethke]] — Dec 8: teenage-boys line, three money makers, 500K Instagram goal
 - [[Gogo Bethke]] — Dec 9: home alone for the first time in years, craving solitude, always surrounded by help
+- [[Gogo Bethke]] — Dec 9-10: $200 decision, "figuring it out entertains me" ChatGPT reflection, sponsor Curt Shewell training #teamgogo
+- [[Mindset]] — Dec 9: Rolex promise, kept and paid forward
+- [[Co-Sponsorship and Agent Attraction System]] — Dec 9: Rolex for any personally sponsored agent who brings 100 agents to eXp

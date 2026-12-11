@@ -2,7 +2,7 @@
 type: concept
 tags: [agent-attraction, co-sponsorship, revenue-share, exp-realty, teams, real-estate-math, lead-generation]
 sources: ["[[The Circle Coaching — Team Accountability and Firing, Team Profitability, AI Agents and Idea Pipelines, and Stage CTAs (de-identified)]]", "[[Top Negotiation Objections in Real Estate (Austin Rankin, Curt Shewell and Leila Modetz, GoGetEm)]]", "[[teamgogo Training — eXpCon Tech Recap, eXp MCP Connectors and Halo AI Websites (Oct 2026)]]", "[[The Circle Coaching — AI Search Optimization, ManyChat Keyword Funnels, One Website per Money Maker and No-Flyer Personal Branding (de-identified)]]", "[[The Circle Coaching — Handling Criticism at the Top, Agent Attraction Targeting, Three-Tier Product Ladders and Burnout-Proof Scheduling (de-identified)]]", "[[CoWithGogo — The Co-Sponsor System and the Agent-Attraction Website (Gogo Bethke)]]", "[[How Does Co-Sponsorship Work at eXp]]", "[[The Circle Coaching — Post-Close Farming, Sponsor Onboarding and Brand Naming (de-identified)]]", "[[The Circle Coaching — Agent-Attraction Video, Enrollment Calls, Speaking and Team Leadership (de-identified)]]", "[[The Circle Coaching — Peer-Led Calls, the Attraction Page, Downline Community and Delegation Rules (de-identified)]]", "[[Instagram — 2026-10 (Gogo Bethke)]]", "[[Instagram — 2026-11 (Gogo Bethke)]]", "[[The Circle Coaching — Achievers Live in the Future, a Busy Producer's Agent Attraction System and a Grok Bot per VA (de-identified)]]", "[[Instagram — 2026-12 (Gogo Bethke)]]"]
-updated: 2026-12-06
+updated: 2026-12-11
 ---
 
 # Co-Sponsorship and the Agent-Attraction Website System
@@ -182,3 +182,7 @@ Told in a Dec 5 story after a call with two top producers (33 and 24 transaction
 - [[Lead Generation]]
 - [[Public Speaking and Stage Presentations]]
 - [[How Does Co-Sponsorship Work at eXp]]
+
+## Rolex incentive for 100 sponsored agents (Instagram, Dec 9 2026)
+
+Gogo offers a Rolex to any agent she personally sponsors who brings 100 personally sponsored agents to eXp, mirroring the one her sponsor gave her for hitting 100 in 2018. Her CTA is to comment PARTNER. Source: [[Instagram — 2026-12 (Gogo Bethke)]].
