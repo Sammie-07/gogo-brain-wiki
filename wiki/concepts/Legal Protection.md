@@ -1,8 +1,8 @@
 ---
 type: concept
 tags: [legal-protection, asset-protection, real-estate, business-structure, risk-management]
-sources: [[[ChatGPT Controlling Your Browser — Social Media, CRM and Paperwork (Nathan, GoGetEm)]], [[How To Make Your Personal Assets Invisible (Toby Mathis)]], [[Top 8 Lawsuits Real Estate Agents Have To Deal With (Toby Mathis)]], [[How To Set Up A Real Estate Agent Business (Toby Mathis)]], [[Tax Structure and Legacy Planning for Real Estate Professionals (Toby Mathis)]], [[The Circle Coaching — Tax Strategy, Asset Protection and Financial Hygiene (de-identified)]], [[The Circle Coaching — Genius Zone, Delegation Systems and Building the Right Team (de-identified)]], [[The Circle Coaching — Consistency, Partnership Dissolution, Team Profitability and Golden Handcuffs (de-identified)]], [[The Circle Coaching — Keyword Automation, Scarcity Positioning and Box-in-a-Box Structure (de-identified)]], [[The Circle Coaching — NDA Everyone, Golden-Handcuffs Hiring, Brand Architecture and the Freedom Arc (de-identified)]], [[The Circle Coaching — Peer-Led Calls, the Attraction Page, Downline Community and Delegation Rules (de-identified)]], [[How to Reduce Your Taxable Income (Tyler McBroom, teamgogo Open Training Sep 2026)]]]
-updated: 2026-10-16
+sources: [[[ChatGPT Controlling Your Browser — Social Media, CRM and Paperwork (Nathan, GoGetEm)]], [[How To Make Your Personal Assets Invisible (Toby Mathis)]], [[Top 8 Lawsuits Real Estate Agents Have To Deal With (Toby Mathis)]], [[How To Set Up A Real Estate Agent Business (Toby Mathis)]], [[Tax Structure and Legacy Planning for Real Estate Professionals (Toby Mathis)]], [[The Circle Coaching — Tax Strategy, Asset Protection and Financial Hygiene (de-identified)]], [[The Circle Coaching — Genius Zone, Delegation Systems and Building the Right Team (de-identified)]], [[The Circle Coaching — Consistency, Partnership Dissolution, Team Profitability and Golden Handcuffs (de-identified)]], [[The Circle Coaching — Keyword Automation, Scarcity Positioning and Box-in-a-Box Structure (de-identified)]], [[The Circle Coaching — NDA Everyone, Golden-Handcuffs Hiring, Brand Architecture and the Freedom Arc (de-identified)]], [[The Circle Coaching — Peer-Led Calls, the Attraction Page, Downline Community and Delegation Rules (de-identified)]], [[How to Reduce Your Taxable Income (Tyler McBroom, teamgogo Open Training Sep 2026)]], [[Instagram — 2026-12 (Gogo Bethke)]]]
+updated: 2026-12-12
 ---
 
 # Legal Protection
@@ -130,3 +130,7 @@ Source: [[ChatGPT Controlling Your Browser — Social Media, CRM and Paperwork (
 - [[Wealth Building]]
 - [[Toby Mathis]]
 - [[Real Estate Teams]]
+
+## Update the living trust after a life event (Instagram, Dec 2026)
+
+Gogo and Duane's own stack: LLCs, put in holding companies, real estate in a land trust, all under a living trust. She signed an updated trust before a notary on Dec 10 because their oldest turned 18 and can now be responsible if something happens to them, replacing guardians and "financial sitters." Rule of thumb: create one if you don't have it, and revisit it after any significant life event. She only recommends a trust-setup company she uses herself. Source: [[Instagram — 2026-12 (Gogo Bethke)]].

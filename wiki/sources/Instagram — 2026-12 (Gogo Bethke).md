@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-08 (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-10 (UTC).
 
 ## Key Takeaways
 
@@ -95,6 +95,15 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **Self-knowledge via ChatGPT (story, Dec 10).** She asked ChatGPT to "tell me something I might not realize about myself." The answer she shared: the moment she figures something out she wants to teach others, which she has turned into multiple businesses; even with $100 million in the bank she would still get excited about a new technology, figure out how to monetize it and teach it, "Because figuring shit out genuinely entertains you." Her challenge may be learning to enjoy something without turning it into a business; she asked followers when they last picked up a hobby without thinking about monetizing it.
 - Skipped (Dec 9): a GoGet'Em Community content poll story (promo), a nail-appointment story.
 
+### Dec 10 (UTC, daytime) — Living trust refresh, "today is the youngest I'll ever be", and a better room for producers
+
+- **Protect what you built: LLCs, holding company, land trust, living trust ([Reel](https://www.instagram.com/reel/DgyNl6Fz3e4/), stories).** Caption: "You worked way too hard to just leave it up to the government what's gonna happen with what you've built. Protect it! Structure it! Set your kids up for #generationalwealth." Her structure in one line: "Get LLCs, put those in Holding Companies, #realestate into #landtrust and all into #livingtrust." She and Duane signed their updated, "very detailed living trust" in front of a notary that day because "we want our kids to be taken care of exactly the way we want it, not how the government wants it." The trigger to revisit: "if you have a significant life event that justifies changing your living trust, highly recommend it." Theirs was Coby turning 18 last year: he is now an adult who can be in charge if something happens to them, "No more babysitters and financial sitters for the kids." Her reminder: "create one if you don't have one, or … change it if it needs updating." She added: "I never recommend any company unless I use them!" (The comment-keyword offer for the company they use is promo; not recorded.)
+- **"Today is the youngest I'll ever be" ([Reel](https://www.instagram.com/reel/DgyQOvJTcnV/)).** "When I'm hard on myself and my body, when I pick myself apart, when I feel every bit of 45 I remind myself that TODAY IS THE YOUNGEST I'LL EVER BE!! So that should be your reminder too! … Enjoy it!!!"
+- **A better room for producers ([post](https://www.instagram.com/p/DgxWmyhE5ZG/)).** "Most producing agents I talk to are not looking for a rescue. They are looking for a bigger room, with better opportunities. Better conversations, better systems, and support that respects the business they already built." Her #teamgogo standard: "If you produce $2M to $10M a year, you should not have to shrink to fit your brokerage."
+- **Shopping day with Duane (stories).** She took Duane shopping because he "owns nothing brown" and has "a million short sleeves" and seven black long sleeves; they like to match, and Florida "never really gets winter," so he needed fall colors (browns, bordeaux, dark greens). A light couple moment (spoken name garbled in the transcript; Duane per the on-screen tag).
+- **Tesla self-drive Reel and story.** "In a couple years I won't remember how to drive… since I got this @teslamotors I've had it in self drive the whole time." She jokes about wanting a 6,000 lb luxury model for tax write-off purposes. The story shows the new update's drone-style camera view following the car.
+- Skipped (Dec 10): a dog-treat clip, a jeans-size banter clip, duplicate reposts of the living-trust and Tesla stories.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -116,3 +125,8 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Gogo Bethke]] — Dec 9-10: $200 decision, "figuring it out entertains me" ChatGPT reflection, sponsor Curt Shewell training #teamgogo
 - [[Mindset]] — Dec 9: Rolex promise, kept and paid forward
 - [[Co-Sponsorship and Agent Attraction System]] — Dec 9: Rolex for any personally sponsored agent who brings 100 agents to eXp
+- [[Gogo Bethke]] — Dec 10: living trust refresh after Coby turned 18, "youngest I'll ever be", shopping day, Tesla self-drive
+- [[Legal Protection]] — Dec 10: LLCs → holding companies → land trust → living trust, and updating the trust after a life event
+- [[Wealth Building]] — Dec 10: generational-wealth structure and "protect what you've built"
+- [[Mindset]] — Dec 10: "today is the youngest I'll ever be"
+- [[Co-Sponsorship and Agent Attraction System]] — Dec 10: "a bigger room" positioning for $2M-$10M producers
