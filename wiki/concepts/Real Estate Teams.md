@@ -911,3 +911,6 @@ Gogo asked her director of operations what she paid in wages in 2026 year to dat
 
 ## 27 VAs to 6 at the Same Revenue (Dec 8 2026 Instagram)
 "At some point, just a few years ago I had 27 VAs at once. We made $2M that year. Now I have 6 and we make the same amount." Her point: leaner human headcount plus AI ([[Muse]]) can hold the same output; see [[AI for Real Estate]]. Source: [[Instagram — 2026-12 (Gogo Bethke)]].
+
+## 27 VAs as a Cost Move (Dec 13 2026 Instagram)
+Gogo says that when she had 27 VAs, she was already being smart about cost: hiring virtual assistants reduced what employees cost her. See also [[AI for Real Estate]]. Source: [[Instagram — 2026-12 (Gogo Bethke)]].

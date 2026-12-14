@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-10 (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-13 (UTC).
 
 ## Key Takeaways
 
@@ -104,6 +104,12 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **Tesla self-drive Reel and story.** "In a couple years I won't remember how to drive… since I got this @teslamotors I've had it in self drive the whole time." She jokes about wanting a 6,000 lb luxury model for tax write-off purposes. The story shows the new update's drone-style camera view following the car.
 - Skipped (Dec 10): a dog-treat clip, a jeans-size banter clip, duplicate reposts of the living-trust and Tesla stories.
 
+### Dec 13 (UTC) — AI to "give your life back", and a 19-year-old who dislikes AI
+
+- **AI and time ([Reel](https://www.instagram.com/reel/Dg5RCa0TUy6/)).** Caption: "Never has there ever been so easy to make money, keep more of it and work so little. Use AI to give your life back. And if u need help reach out to me."
+- **A generational gap on AI ([story](https://www.instagram.com/stories/gogosrealestate/4051359346022864255)).** Her new hobby is coloring; when a box of coloring books arrived from Amazon, her 19-year-old son opened it and said, "Mom, these are AI books." She asked why he cared, since she just wants to sit, enjoy and reduce her stress. That led to a conversation about AI: his generation "really, really hate AI," and she reasons they have a totally different experience of the technology world than hers. Her own angle: a few years ago she had 27 VAs, and even then she was smart about cost, because hiring virtual assistants reduced what employees cost her. (The story's transcript cuts off here.)
+- Skipped (Dec 13): a Christmas-tree photo collage story with no text.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -130,3 +136,6 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Wealth Building]] — Dec 10: generational-wealth structure and "protect what you've built"
 - [[Mindset]] — Dec 10: "today is the youngest I'll ever be"
 - [[Co-Sponsorship and Agent Attraction System]] — Dec 10: "a bigger room" positioning for $2M-$10M producers
+- [[AI for Real Estate]] — Dec 13: "Use AI to give your life back" and the Gen Z pushback on AI
+- [[Real Estate Teams]] — Dec 13: 27 VAs as a cost-reduction move
+- [[Gogo Bethke]] — Dec 13: coloring as a stress-relief hobby, 19-year-old son's view of AI
