@@ -1,8 +1,8 @@
 ---
 type: entity
 tags: [organization, tool, ai, assistant, automation, meta]
-sources: ["[[teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]]", "[[Instagram — 2026-12 (Gogo Bethke)]]", "[[The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]]"]
-updated: 2026-12-04
+sources: ["[[teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]]", "[[Instagram — 2026-12 (Gogo Bethke)]]", "[[The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]]", "[[Meet Your New Business Partner — Muse AI (Gogo Bethke, GoGetEm)]]", "[[The Circle Coaching — Consistency Over the Roller Coaster, Multiple Income Streams, AI Assistants and Monthly Attraction Events (de-identified)]]"]
+updated: 2026-12-14
 ---
 
 # Muse
@@ -20,6 +20,14 @@ Muse connects natively to Meta's apps (Instagram, Facebook, Messenger, WhatsApp)
 - **Security:** give it its own email, keep banking on an email it can't reach, use two-step login, share one Drive folder rather than the whole Drive. Gogo routes all password resets to a private account only she and [[Kristy Waker]] can open.
 - **Team split ([[Kristy Waker]]):** Muse is the personal/executive assistant; Claude is for building big tools.
 - **Gogo's prompt:** ask it "what would you do in my position" for a concrete weekly goal (3 buyers at $500K, 3 sellers at $1M), then have it set up the plan.
+
+## Gogo's Own Setup (GoGet'Em, Dec 8 2026)
+- Her **one private AI** ("Sassy"); the team has access to every other tool. Personal things in the private AI, team things in a shared tool (Claude projects, Grok bots).
+- 8:30 AM and 4:00 PM voice reports with bullet points; "complete" instead of repeats; weekday-only lists. Rules saved with "remember this."
+- Instagram: flags only DMs needing a reply; counts only the exact "partner" keyword; 10 engagers and 5 non-eXp top producers each morning; at most 10 follow invites a morning.
+- Content-ideas dashboard (mock-up images, notes, done box) and a "stock trader" social dashboard that found ~90% of "partner" commenters never got the link (an extra opt-in step).
+- Privacy: no email that receives bank or password resets; NDAs and contracts outside its Drive. "Forget privacy if you want assistance."
+Sources: [[Meet Your New Business Partner — Muse AI (Gogo Bethke, GoGetEm)]], [[The Circle Coaching — Consistency Over the Roller Coaster, Multiple Income Streams, AI Assistants and Monthly Attraction Events (de-identified)]].
 
 ## Related
 - [[AI for Real Estate]]

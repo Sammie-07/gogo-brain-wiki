@@ -1,8 +1,8 @@
 ---
 type: concept
 tags: [agent-attraction, co-sponsorship, revenue-share, exp-realty, teams, real-estate-math, lead-generation]
-sources: ["[[The Circle Coaching — Team Accountability and Firing, Team Profitability, AI Agents and Idea Pipelines, and Stage CTAs (de-identified)]]", "[[Top Negotiation Objections in Real Estate (Austin Rankin, Curt Shewell and Leila Modetz, GoGetEm)]]", "[[teamgogo Training — eXpCon Tech Recap, eXp MCP Connectors and Halo AI Websites (Oct 2026)]]", "[[The Circle Coaching — AI Search Optimization, ManyChat Keyword Funnels, One Website per Money Maker and No-Flyer Personal Branding (de-identified)]]", "[[The Circle Coaching — Handling Criticism at the Top, Agent Attraction Targeting, Three-Tier Product Ladders and Burnout-Proof Scheduling (de-identified)]]", "[[CoWithGogo — The Co-Sponsor System and the Agent-Attraction Website (Gogo Bethke)]]", "[[How Does Co-Sponsorship Work at eXp]]", "[[The Circle Coaching — Post-Close Farming, Sponsor Onboarding and Brand Naming (de-identified)]]", "[[The Circle Coaching — Agent-Attraction Video, Enrollment Calls, Speaking and Team Leadership (de-identified)]]", "[[The Circle Coaching — Peer-Led Calls, the Attraction Page, Downline Community and Delegation Rules (de-identified)]]", "[[Instagram — 2026-10 (Gogo Bethke)]]", "[[Instagram — 2026-11 (Gogo Bethke)]]", "[[The Circle Coaching — Achievers Live in the Future, a Busy Producer's Agent Attraction System and a Grok Bot per VA (de-identified)]]", "[[Instagram — 2026-12 (Gogo Bethke)]]"]
-updated: 2026-12-12
+sources: ["[[The Circle Coaching — Team Accountability and Firing, Team Profitability, AI Agents and Idea Pipelines, and Stage CTAs (de-identified)]]", "[[Top Negotiation Objections in Real Estate (Austin Rankin, Curt Shewell and Leila Modetz, GoGetEm)]]", "[[teamgogo Training — eXpCon Tech Recap, eXp MCP Connectors and Halo AI Websites (Oct 2026)]]", "[[The Circle Coaching — AI Search Optimization, ManyChat Keyword Funnels, One Website per Money Maker and No-Flyer Personal Branding (de-identified)]]", "[[The Circle Coaching — Handling Criticism at the Top, Agent Attraction Targeting, Three-Tier Product Ladders and Burnout-Proof Scheduling (de-identified)]]", "[[CoWithGogo — The Co-Sponsor System and the Agent-Attraction Website (Gogo Bethke)]]", "[[How Does Co-Sponsorship Work at eXp]]", "[[The Circle Coaching — Post-Close Farming, Sponsor Onboarding and Brand Naming (de-identified)]]", "[[The Circle Coaching — Agent-Attraction Video, Enrollment Calls, Speaking and Team Leadership (de-identified)]]", "[[The Circle Coaching — Peer-Led Calls, the Attraction Page, Downline Community and Delegation Rules (de-identified)]]", "[[Instagram — 2026-10 (Gogo Bethke)]]", "[[Instagram — 2026-11 (Gogo Bethke)]]", "[[The Circle Coaching — Achievers Live in the Future, a Busy Producer's Agent Attraction System and a Grok Bot per VA (de-identified)]]", "[[Instagram — 2026-12 (Gogo Bethke)]]", "[[teamgogo Training — Curt Shewell on Agent Attraction Talk Tracks, the Three Lists and MOPFI (Dec 2026)]]", "[[The Circle Coaching — Consistency Over the Roller Coaster, Multiple Income Streams, AI Assistants and Monthly Attraction Events (de-identified)]]"]
+updated: 2026-12-14
 ---
 
 # Co-Sponsorship and the Agent-Attraction Website System
@@ -171,6 +171,18 @@ Told in a Dec 5 story after a call with two top producers (33 and 24 transaction
 - **Get to ICON.** An agent a few transactions short of ICON can be helped there with referrals.
 - **The $8,000 bonus.** eXp now pays $8,000 per agent you bring who caps in their first year (Gogo's own statement, supersedes the earlier "unverified" note).
 - **The math is on the other side of every deal.** Each transaction has another agent on the other side; if ten recruits came over, "that's $80,000 in the first year just in revenue share." Not all will join, but the brokerage choice compounds. See [[Instagram — 2026-12 (Gogo Bethke)]].
+
+## Curt Shewell's Three Lists and Permission Questions (#teamgogo, Dec 9 2026)
+- Lead with production help (eXp toolkits), not rev share. Close your first 10 recruits with an upline partner on a three-way call so the process duplicates.
+- **Hot 100 / wish list / target list** (people you know; $10M+ egos; $1M–$10M producers). Call target agents with their numbers in mind: "you fit the avatar."
+- Permission questions answered "no", then "I like how you think. Let's do it your way." Never answer, ask the next question; cap the first meeting at one hour. MOPFI: make other people feel important.
+Source: [[teamgogo Training — Curt Shewell on Agent Attraction Talk Tracks, the Three Lists and MOPFI (Dec 2026)]].
+
+## Solo Producers Over Mega-Teams; Monthly Two-Hour Events (Circle, Dec 8 2026)
+- Prefer solo producers with a good local reputation who can cap over mega-teams (lower caps, leaders who don't teach rev share/stock/ICON). "We don't chase or beg. They're lucky they get to work with us."
+- $8K-bonus math: this year's co-op deals, half say no, the rest × $8,000 is what you leave on the table.
+- **Monthly event:** hour 1 free teaching on a 12-month theme; hour 2 hands-on tech setup, charged unless they join your downline. Worthwhile giveaway, must be present to win; recap sessions.
+Source: [[The Circle Coaching — Consistency Over the Roller Coaster, Multiple Income Streams, AI Assistants and Monthly Attraction Events (de-identified)]].
 
 ## Related
 

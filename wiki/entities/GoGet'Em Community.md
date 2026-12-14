@@ -1,8 +1,8 @@
 ---
 type: entity
 tags: [organization, community, real-estate]
-sources: ["[[Top Negotiation Objections in Real Estate (Austin Rankin, Curt Shewell and Leila Modetz, GoGetEm)]]", "[[ChatGPT Controlling Your Browser — Social Media, CRM and Paperwork (Nathan, GoGetEm)]]", "[[I Send One Email a Day]]", "[[How to Host Open Houses]]", "[[Where Are You At — Brand Tracker]]", "[[Creating Professional Headshots Using AI]]", "[[Same Photo Everywhere]]", "[[Same Username Everywhere]]", "[[Up to Date Bio]]", "[[Securing Your Domain]]", "[[Welcome to the GoGet'Em Community]]", "[[How to Convert More Clients With Email (Eben Pagan, GoGetEm)]]", "[[Instagram — 2026-10 (Gogo Bethke)]]", "[[Instagram — 2026-11 (Gogo Bethke)]]", "[[From TikTok Home Tours to Real Estate Leads (Nadia, GoGetEm)]]", "[[TikTok for Real Estate Agents (Liz Brown, GoGetEm)]]"]
-updated: 2026-12-02
+sources: ["[[Top Negotiation Objections in Real Estate (Austin Rankin, Curt Shewell and Leila Modetz, GoGetEm)]]", "[[ChatGPT Controlling Your Browser — Social Media, CRM and Paperwork (Nathan, GoGetEm)]]", "[[I Send One Email a Day]]", "[[How to Host Open Houses]]", "[[Where Are You At — Brand Tracker]]", "[[Creating Professional Headshots Using AI]]", "[[Same Photo Everywhere]]", "[[Same Username Everywhere]]", "[[Up to Date Bio]]", "[[Securing Your Domain]]", "[[Welcome to the GoGet'Em Community]]", "[[How to Convert More Clients With Email (Eben Pagan, GoGetEm)]]", "[[Instagram — 2026-10 (Gogo Bethke)]]", "[[Instagram — 2026-11 (Gogo Bethke)]]", "[[From TikTok Home Tours to Real Estate Leads (Nadia, GoGetEm)]]", "[[TikTok for Real Estate Agents (Liz Brown, GoGetEm)]]", "[[Meet Your New Business Partner — Muse AI (Gogo Bethke, GoGetEm)]]"]
+updated: 2026-12-14
 ---
 
 # GoGet'Em Community
@@ -117,6 +117,9 @@ Faceless TikTok home tours with guest Nadia (Cape Coral relocation agent): one n
 
 ## Nov 17, 2026 training
 November's TikTok theme continued with guest Liz Brown: formats, seven videos per listing, TikTok Live, Edits and Repurpose.io. See [[TikTok for Real Estate Agents (Liz Brown, GoGetEm)]].
+
+## Dec 8, 2026 Training: Muse AI
+Gogo's "Meet Your New Business Partner: Muse AI" session. About 90% of what she promotes on social media is already included in the membership (not #teamgogo trainings); trainings given elsewhere are usually added the following week. Her "How to Make Six Digits in Part-Time Hours" series will live in the community. Source: [[Meet Your New Business Partner — Muse AI (Gogo Bethke, GoGetEm)]].
 
 ## Related
 

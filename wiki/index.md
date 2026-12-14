@@ -139,7 +139,7 @@
 
 ---
 
-## Sources (402 ingested)
+## Sources (405 ingested)
 
 | Page                                            | Author       | Published  | Summary                                                                                      |
 | ----------------------------------------------- | ------------ | ---------- | -------------------------------------------------------------------------------------------- |
@@ -545,6 +545,9 @@
 | [[sources/The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]] | Kristy Waker | 2026-11-17 | **NDA de-identified (raw not retained).** Kristy-led Q&A (Gogo absent): team AI stack (Claude, ChatGPT, Muse, a Grok bot per person), Grok bots keep separate memories, Grok cost ceiling (\$130 → \$260/month), AI-run operations (email + calendar + Zoom notes + Trello, QuickBooks reconciliation), Claude for planning vs ChatGPT for visuals, one brain via the Supabase API, Wordboard text templates, Loom/Grok-teach SOPs, written requirements + Friday tracker reviews, ChatGPT business profiles; members get one hour a month with Gogo's team. |
 | [[sources/TikTok for Real Estate Agents (Liz Brown, GoGetEm)]] | GoGet'Em Community | 2026-11-17 | Guest Liz Brown: TikTok is where strangers find you; formats (thought videos, comment replies, stitches, local-business features, map videos, text hooks → scripts); seven videos per listing; TikTok Live as "the most important play"; Edits versions + Repurpose.io; ManyChat needs a business account; "you become the brand"; market statewide; Gogo once told her TikTok was a waste of time. |
 | [[sources/teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]] | #teamgogo | 2026-12-02 | Kristy-hosted: guest Aaron runs Muse "as a scheduled team" (one job you hate doing twice, approval gate, daily reports, Monday contact sweep, sphere/old-lead reactivation, landlord group); AI security (own email, scope one Drive folder); Nick's holiday Halo prompts and Gogo's "be the local source"; Jason Dupree rates ~7.25%; Gogo's Florida license and free part-time six-figure series for #teamgogo. |
+| [[sources/The Circle Coaching — Consistency Over the Roller Coaster, Multiple Income Streams, AI Assistants and Monthly Attraction Events (de-identified)]] | Gogo Bethke | 2026-12-08 | **NDA de-identified (raw not retained).** The real estate roller coaster and the same routines every week; 75% VA rule; get paid for everything (mortgage program ~0.5%, $8K first-year-cap bonus math, affiliates); solo producers over mega-teams; Muse as private AI vs shared team tools; monthly two-hour attraction events (free teaching, paid setup unless they join). |
+| [[sources/Meet Your New Business Partner — Muse AI (Gogo Bethke, GoGetEm)]] | Gogo Bethke | 2026-12-08 | GGTC training: 27 VAs to 6 plus AIs; Muse as her one private AI ("Sassy"); 8:30 AM / 4 PM voice reports; Instagram DM and keyword rules, 10 follow invites a morning; content-ideas and "stock trader" social dashboards; the "partner" funnel leak (~90% lost to an extra opt-in step); privacy rules (no bank-reset email, NDAs outside its Drive); Florida license and part-time six-figure series. |
+| [[sources/teamgogo Training — Curt Shewell on Agent Attraction Talk Tracks, the Three Lists and MOPFI (Dec 2026)]] | #teamgogo | 2026-12-09 | Guest Curt Shewell: how he recruited Gogo and the 100-front-line Rolex bet; fit and duplication; hot 100 / wish / target lists; permission-question talk tracks and objection handling; MOPFI; four conversations a week. Jason Dupree market minute (non-QM >20% of loans); Dec 16 last training of 2026; Gogo's free part-time six-figure series. |
 
 ---
 

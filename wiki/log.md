@@ -1132,3 +1132,6 @@ Recounted wiki/sources (402 pages) against index rows: every page has exactly on
 
 ## [2026-12-14] ingest | Instagram captions and stories through 2026-12-13
 1 caption and 2 stories (2026-12-13 02:33 to 16:10 UTC). Extended Instagram — 2026-12; updated Gogo Bethke, AI for Real Estate, Real Estate Teams. Skipped a text-less Christmas collage story; no Circle seat numbers.
+
+## [2026-12-14] ingest | Weekly trainings: Circle Dec 8, GGTC Muse AI (Dec 8), #teamgogo Dec 9
+Weekly trainings auto-ingest. (1) The Circle Coaching — Consistency Over the Roller Coaster, Multiple Income Streams, AI Assistants and Monthly Attraction Events (de-identified; NDA, raw not retained). (2) Meet Your New Business Partner — Muse AI (Gogo Bethke, GoGetEm). (3) teamgogo Training — Curt Shewell on Agent Attraction Talk Tracks, the Three Lists and MOPFI (Dec 2026). Updated #teamgogo, Curt Shewell, Jason Dupree, Gogo Bethke, Muse, GoGet'Em Community, Co-Sponsorship and Agent Attraction System, AI for Real Estate, The Circle, Mindset, Wealth Building, Real Estate Teams, Social Media and Email Marketing. Left out: attendee names and details, Muse-report org and follower counts that conflict with confirmed figures, any Circle numbers. GGTC "Recap and Audit Call" (Dec) has no recording link yet. Index → 405.
