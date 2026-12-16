@@ -77,7 +77,8 @@ sources:
   - "[[The Circle Coaching — Achievers Live in the Future, a Busy Producer's Agent Attraction System and a Grok Bot per VA (de-identified)]]"
   - "[[The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]]"
   - "[[teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]]"
-updated: 2026-12-04
+  - "[[Instagram — 2026-12 (Gogo Bethke)]]"
+updated: 2026-12-15
 ---
 
 # Productivity
@@ -376,6 +377,8 @@ Don't hire a second version of yourself. Hire for the skills and personality tra
 At a certain income level, time becomes scarcer than money. When that threshold is crossed, designing your offers around time protection (group programs, digital products, recurring models) becomes more important than optimizing for revenue per hour.
 
 The shift: from "how do I earn more per transaction?" to "how do I serve more people without proportionally more hours?"
+
+**Gogo's take (Dec 2026 story).** After speaking with an owner at $5 million in revenue who "traded her life for it" (70+ hours a week, stress "through the roof"), Gogo asked, "When is the money worth it?" Her answer is to build digital products that pay while you sleep. Source: [[Instagram — 2026-12 (Gogo Bethke)]].
 
 ## Pre-Launch Selling Strategy (Zee Slingsby)
 

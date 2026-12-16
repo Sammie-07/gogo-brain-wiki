@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-13 (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-15 (UTC).
 
 ## Key Takeaways
 
@@ -110,6 +110,10 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **A generational gap on AI ([story](https://www.instagram.com/stories/gogosrealestate/4051359346022864255)).** Her new hobby is coloring; when a box of coloring books arrived from Amazon, her 19-year-old son opened it and said, "Mom, these are AI books." She asked why he cared, since she just wants to sit, enjoy and reduce her stress. That led to a conversation about AI: his generation "really, really hate AI," and she reasons they have a totally different experience of the technology world than hers. Her own angle: a few years ago she had 27 VAs, and even then she was smart about cost, because hiring virtual assistants reduced what employees cost her. (The story's transcript cuts off here.)
 - Skipped (Dec 13): a Christmas-tree photo collage story with no text.
 
+### Dec 15 (UTC) — "When is the money worth it?"
+
+- **Revenue that cost a life ([story](https://www.instagram.com/stories/gogosrealestate/4052325129962515211)).** After a conversation with a business owner doing $5 million in revenue who "traded her life for it" (70+ hours a week, stress "through the roof"), she asks: "When is the money worth it?" Her answer: "we're building digital products that pay while she sleeps." Ends with a call to comment CIRCLE to coach with her (no details kept).
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -139,3 +143,5 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[AI for Real Estate]] — Dec 13: "Use AI to give your life back" and the Gen Z pushback on AI
 - [[Real Estate Teams]] — Dec 13: 27 VAs as a cost-reduction move
 - [[Gogo Bethke]] — Dec 13: coloring as a stress-relief hobby, 19-year-old son's view of AI
+- [[Productivity]] — Dec 15: "When is the money worth it?" and digital products that pay while you sleep
+- [[Gogo Bethke]] — Dec 15: the $5M-revenue, 70-hours-a-week conversation
