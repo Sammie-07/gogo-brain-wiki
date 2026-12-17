@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-15 (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-16 (UTC).
 
 ## Key Takeaways
 
@@ -114,6 +114,14 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 - **Revenue that cost a life ([story](https://www.instagram.com/stories/gogosrealestate/4052325129962515211)).** After a conversation with a business owner doing $5 million in revenue who "traded her life for it" (70+ hours a week, stress "through the roof"), she asks: "When is the money worth it?" Her answer: "we're building digital products that pay while she sleeps." Ends with a call to comment CIRCLE to coach with her (no details kept).
 
+### Dec 15-16 (UTC) — Two Muse dashboards, "$200 to millions", and a year in review
+
+- **Two Muse dashboards ([Reel](https://www.instagram.com/reel/Dg-1iqzzfTu/), stories).** Opening line: "I did not need more discipline. I needed my social media out of my head." She spent two days building two dashboards with Muse: **Content Ideas** (carousels, reels, posts and stories with the hook on the image, caption written and a call to action on each; finished posts waiting each morning, a note under anything to change, approve what you love; "Nothing posts without your approval. Your account stays yours.") and a **Social Media Dashboard** (accounts, follower growth, top posts, likes and comments in one place). In stories she said she had been "head down in my Muse AI" building dashboards "that are going to give me even more time freedom in 2027," then decided to share them: a copy-and-paste prompt, a quiz about who you are and your ideal client, first ten ideas included, "about an hour" to set up (an estimate, not a guarantee; your own Muse access required). Of her own board: "5 min every morning and the rest of my day is free." Comment MUSE to get them.
+- **"$200 to millions was not luck" ([post](https://www.instagram.com/p/DhA0P6TjCnH/)).** "It was 7 rules I never broke, on the good days and on the boring ones. Learn the process, track the numbers, hire leverage, keep your promises." She says she will break one down every week. (The seven rules aren't listed in the caption.)
+- **Switch decisions in December ([post](https://www.instagram.com/p/DhBWszJD9eI/)).** "Agents switch brokerages in January. The smart ones run the numbers in December": cap, split, fees and what you actually kept this year. Invites agents to eXp with her and a co-sponsor; comment PARTNER for the first step.
+- **A year in review ([Reel](https://www.instagram.com/reel/DhBZ3RjTQio/)).** "I feel like I haven't done much this year.. Then I looked back, month by month." and "God is so good. I am so grateful for my family, my people, and this beautiful life we get to live."
+- Skipped (Dec 15-16): dashboard screenshot stories with follower/view counts (not hers to restate, and metrics conflict with confirmed figures), a reply-to-story screenshot from a follower.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -145,3 +153,6 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Gogo Bethke]] — Dec 13: coloring as a stress-relief hobby, 19-year-old son's view of AI
 - [[Productivity]] — Dec 15: "When is the money worth it?" and digital products that pay while you sleep
 - [[Gogo Bethke]] — Dec 15: the $5M-revenue, 70-hours-a-week conversation
+- [[Muse]] — Dec 15: the Content Ideas and Social Media dashboards she packaged as a copy-and-paste prompt
+- [[AI for Real Estate]] — Dec 15: Muse dashboards, "5 min every morning", approval-first posting
+- [[Gogo Bethke]] — Dec 15-16: "$200 to millions" 7 rules, year-in-review gratitude

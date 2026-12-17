@@ -2,7 +2,7 @@
 type: entity
 tags: [organization, tool, ai, assistant, automation, meta]
 sources: ["[[teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]]", "[[Instagram — 2026-12 (Gogo Bethke)]]", "[[The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]]", "[[Meet Your New Business Partner — Muse AI (Gogo Bethke, GoGetEm)]]", "[[The Circle Coaching — Consistency Over the Roller Coaster, Multiple Income Streams, AI Assistants and Monthly Attraction Events (de-identified)]]"]
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 # Muse
@@ -35,3 +35,6 @@ Sources: [[Meet Your New Business Partner — Muse AI (Gogo Bethke, GoGetEm)]], 
 - [[Lead Generation]]
 - [[Halo]]
 - [[#teamgogo]]
+
+## Dashboards Gogo Packaged (Dec 15 2026 Instagram)
+After two days building them for herself, Gogo shared a copy-and-paste prompt that has Muse build a Content Ideas dashboard (finished posts for review and approval, nothing posts without approval) and a Social Media Dashboard (accounts, growth, top posts, engagement). See [[AI for Real Estate]]. Source: [[Instagram — 2026-12 (Gogo Bethke)]].

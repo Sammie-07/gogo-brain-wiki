@@ -1138,3 +1138,6 @@ Weekly trainings auto-ingest. (1) The Circle Coaching — Consistency Over the R
 
 ## [2026-12-16] ingest | Instagram captions and stories through 2026-12-15
 0 captions and 1 story (2026-12-15 00:33 UTC). Extended Instagram — 2026-12; updated Productivity and Gogo Bethke. No Circle numbers kept.
+
+## [2026-12-17] ingest | Instagram captions and stories through 2026-12-16
+4 captions and 7 stories (2026-12-15 20:01 to 2026-12-16 19:57 UTC). Extended Instagram — 2026-12; updated AI for Real Estate, Muse, Gogo Bethke and Mindset. Skipped dashboard screenshot stories with metrics and a follower reply screenshot; no Circle numbers.
