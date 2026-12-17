@@ -1,8 +1,8 @@
 ---
 type: entity
 tags: [organization, tool, ai, aeo, geo, seo, websites, real-estate]
-sources: ["[[Open to the Public — AI Twins and Avatar Videos with HeyGen (Audrey Van Zee, Oct 2026)]]", "[[teamgogo Training — eXpCon Tech Recap, eXp MCP Connectors and Halo AI Websites (Oct 2026)]]", "[[teamgogo Training — Kim Fraser on Farming, Open Houses and Listing Dominance in a Down Market, plus eXp MCP and REMLO (Oct 2026)]]", "[[Halo — The AI Website Agency You Run by Text (Nick Krem and Eric Post)]]", "[[AssumeList — The Full System, the Four Obstacles and VA Entitlement Math (Nora Simpson)]]", "[[teamgogo Roundtable — Halo AI Websites, Niche Finder and the NAR Reality Check (Sept 2026)]]", "[[How to Reduce Your Taxable Income (Tyler McBroom, teamgogo Open Training Sep 2026)]]", "[[teamgogo Training — Vija Williams on Cash-Offer Seller Leads, the Golden Minute and Multiple Exits (Nov 2026)]]", "[[teamgogo Training — Melissa Albert Builds a Seller Lead Website by Text with Halo (Nov 2026)]]", "[[teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]]"]
-updated: 2026-12-04
+sources: ["[[teamgogo Training — Halo AI Search, 2027 Mortgage Outlook, the eXp Hub and Muse Social Dashboards (Dec 2026)]]", "[[Open to the Public — AI Twins and Avatar Videos with HeyGen (Audrey Van Zee, Oct 2026)]]", "[[teamgogo Training — eXpCon Tech Recap, eXp MCP Connectors and Halo AI Websites (Oct 2026)]]", "[[teamgogo Training — Kim Fraser on Farming, Open Houses and Listing Dominance in a Down Market, plus eXp MCP and REMLO (Oct 2026)]]", "[[Halo — The AI Website Agency You Run by Text (Nick Krem and Eric Post)]]", "[[AssumeList — The Full System, the Four Obstacles and VA Entitlement Math (Nora Simpson)]]", "[[teamgogo Roundtable — Halo AI Websites, Niche Finder and the NAR Reality Check (Sept 2026)]]", "[[How to Reduce Your Taxable Income (Tyler McBroom, teamgogo Open Training Sep 2026)]]", "[[teamgogo Training — Vija Williams on Cash-Offer Seller Leads, the Golden Minute and Multiple Exits (Nov 2026)]]", "[[teamgogo Training — Melissa Albert Builds a Seller Lead Website by Text with Halo (Nov 2026)]]", "[[teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]]"]
+updated: 2026-12-17
 ---
 
 # Halo
@@ -77,6 +77,9 @@ Source: [[teamgogo Training — Vija Williams on Cash-Offer Seller Leads, the Go
 
 ## Dec 2, 2026 training
 [[Nick Krem]] shared 15 copy-paste holiday prompts (Christmas lights near me, drive-thru light shows, tree lightings, tree farms, photos with Santa); add a city and Halo researches, writes and publishes the post. Gogo's description: up to 1,000 sites under one domain for $99/month, built by text "like you're texting your best friend." She still pays a web developer for her older, non-Halo sites.
+
+## Dec 16, 2026 training
+[[Nick Krem]]'s Q1 2027 roadmap: an audit tool that finds and fixes mismatched listings (Zillow, Google Business Profile, Facebook, Instagram) and automatic Google Business Profile posts. Ranking order he gave: website and blogging, Google Business Profile with posts and reviews, YouTube, social media. $99/month after a free first month. Gogo's tip: have Halo rate the top local agent's site and rebuild yours like it, "now you are their biggest competition in 8 minutes"; one $1M lead pays for about 25 years of Halo. See [[teamgogo Training — Halo AI Search, 2027 Mortgage Outlook, the eXp Hub and Muse Social Dashboards (Dec 2026)]].
 
 ## Related
 

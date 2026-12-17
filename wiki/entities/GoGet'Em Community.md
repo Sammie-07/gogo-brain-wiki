@@ -1,8 +1,8 @@
 ---
 type: entity
 tags: [organization, community, real-estate]
-sources: ["[[Top Negotiation Objections in Real Estate (Austin Rankin, Curt Shewell and Leila Modetz, GoGetEm)]]", "[[ChatGPT Controlling Your Browser — Social Media, CRM and Paperwork (Nathan, GoGetEm)]]", "[[I Send One Email a Day]]", "[[How to Host Open Houses]]", "[[Where Are You At — Brand Tracker]]", "[[Creating Professional Headshots Using AI]]", "[[Same Photo Everywhere]]", "[[Same Username Everywhere]]", "[[Up to Date Bio]]", "[[Securing Your Domain]]", "[[Welcome to the GoGet'Em Community]]", "[[How to Convert More Clients With Email (Eben Pagan, GoGetEm)]]", "[[Instagram — 2026-10 (Gogo Bethke)]]", "[[Instagram — 2026-11 (Gogo Bethke)]]", "[[From TikTok Home Tours to Real Estate Leads (Nadia, GoGetEm)]]", "[[TikTok for Real Estate Agents (Liz Brown, GoGetEm)]]", "[[Meet Your New Business Partner — Muse AI (Gogo Bethke, GoGetEm)]]"]
-updated: 2026-12-14
+sources: ["[[Recap and Audit Call (Gogo Bethke, GoGetEm)]]", "[[Top Negotiation Objections in Real Estate (Austin Rankin, Curt Shewell and Leila Modetz, GoGetEm)]]", "[[ChatGPT Controlling Your Browser — Social Media, CRM and Paperwork (Nathan, GoGetEm)]]", "[[I Send One Email a Day]]", "[[How to Host Open Houses]]", "[[Where Are You At — Brand Tracker]]", "[[Creating Professional Headshots Using AI]]", "[[Same Photo Everywhere]]", "[[Same Username Everywhere]]", "[[Up to Date Bio]]", "[[Securing Your Domain]]", "[[Welcome to the GoGet'Em Community]]", "[[How to Convert More Clients With Email (Eben Pagan, GoGetEm)]]", "[[Instagram — 2026-10 (Gogo Bethke)]]", "[[Instagram — 2026-11 (Gogo Bethke)]]", "[[From TikTok Home Tours to Real Estate Leads (Nadia, GoGetEm)]]", "[[TikTok for Real Estate Agents (Liz Brown, GoGetEm)]]", "[[Meet Your New Business Partner — Muse AI (Gogo Bethke, GoGetEm)]]"]
+updated: 2026-12-17
 ---
 
 # GoGet'Em Community
@@ -120,6 +120,9 @@ November's TikTok theme continued with guest Liz Brown: formats, seven videos pe
 
 ## Dec 8, 2026 Training: Muse AI
 Gogo's "Meet Your New Business Partner: Muse AI" session. About 90% of what she promotes on social media is already included in the membership (not #teamgogo trainings); trainings given elsewhere are usually added the following week. Her "How to Make Six Digits in Part-Time Hours" series will live in the community. Source: [[Meet Your New Business Partner — Muse AI (Gogo Bethke, GoGetEm)]].
+
+## Recap and Audit Call (Dec 15 2026)
+Last live of 2026: a year-end AI recap (27 VAs then, 6 VAs plus AI now; "If you're not willing to invest $97 a month into your business, then what are you doing with your life?"), the top-producer dashboard preview, Muse dashboards for live attendees, and two live profile audits: match content to your ideal client, brand on your name not a location, keywords that work on both platforms in comments and DMs, story captions, test CTA placement, a 48-hour booking minimum, email first in DM automations, and an automatic Zoom booking link after every form. Members are reminded of the Tuesday 3 PM ET tech call and the 10% affiliate link. See [[Recap and Audit Call (Gogo Bethke, GoGetEm)]].
 
 ## Related
 

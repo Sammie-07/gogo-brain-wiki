@@ -139,7 +139,7 @@
 
 ---
 
-## Sources (405 ingested)
+## Sources (409 ingested)
 
 | Page                                            | Author       | Published  | Summary                                                                                      |
 | ----------------------------------------------- | ------------ | ---------- | -------------------------------------------------------------------------------------------- |
@@ -548,6 +548,10 @@
 | [[sources/The Circle Coaching — Consistency Over the Roller Coaster, Multiple Income Streams, AI Assistants and Monthly Attraction Events (de-identified)]] | Gogo Bethke | 2026-12-08 | **NDA de-identified (raw not retained).** The real estate roller coaster and the same routines every week; 75% VA rule; get paid for everything (mortgage program ~0.5%, $8K first-year-cap bonus math, affiliates); solo producers over mega-teams; Muse as private AI vs shared team tools; monthly two-hour attraction events (free teaching, paid setup unless they join). |
 | [[sources/Meet Your New Business Partner — Muse AI (Gogo Bethke, GoGetEm)]] | Gogo Bethke | 2026-12-08 | GGTC training: 27 VAs to 6 plus AIs; Muse as her one private AI ("Sassy"); 8:30 AM / 4 PM voice reports; Instagram DM and keyword rules, 10 follow invites a morning; content-ideas and "stock trader" social dashboards; the "partner" funnel leak (~90% lost to an extra opt-in step); privacy rules (no bank-reset email, NDAs outside its Drive); Florida license and part-time six-figure series. |
 | [[sources/teamgogo Training — Curt Shewell on Agent Attraction Talk Tracks, the Three Lists and MOPFI (Dec 2026)]] | #teamgogo | 2026-12-09 | Guest Curt Shewell: how he recruited Gogo and the 100-front-line Rolex bet; fit and duplication; hot 100 / wish / target lists; permission-question talk tracks and objection handling; MOPFI; four conversations a week. Jason Dupree market minute (non-QM >20% of loans); Dec 16 last training of 2026; Gogo's free part-time six-figure series. |
+| [[sources/The Circle Coaching — Clarity Call Walkthrough, Hourly Rate Math, Digital Products and Organic over Ads (de-identified)]] | Gogo Bethke | 2026-12-14 | **NDA de-identified (raw not retained).** Recorded clarity call: how the Circle runs (12-month commitment, NDA, Tuesday noon calls, homework and attendance tracking, blueprint, second brain); January 2027 break; hourly-rate math and red light / green light; hire a dedicated VA; digital product pricing ($97 vs $197–$249), Stan Store front end + GoHighLevel back end; organic over ads. |
+| [[sources/Recap and Audit Call (Gogo Bethke, GoGetEm)]] | Gogo Bethke | 2026-12-15 | GGTC last live of 2026: year of AI recap (27 VAs to 6 plus AI; $97/month pro tiers); Florida license and top-producer dashboard preview; Muse dashboards gift; two live profile audits (ideal-client content, brand on your name not location, keywords on both platforms in comments and DMs, CTA placement tests, 48-hour booking minimum, email-first DM capture, auto Zoom booking). |
+| [[sources/The Circle Coaching — Muse Dashboards, Year-End Statement Audit, Picking Up the Phone and We Get What We Tolerate (de-identified)]] | Gogo Bethke | 2026-12-15 | **NDA de-identified (raw not retained).** Why Gogo built her Muse dashboards; year-end card-statement audit and quarterly accountant; daily active-follower outreach report; flag past clients' life events; act on the download (call, don't email); 90-day trial bars, escalation order, VA paid-day policy; "we get what we tolerate." |
+| [[sources/teamgogo Training — Halo AI Search, 2027 Mortgage Outlook, the eXp Hub and Muse Social Dashboards (Dec 2026)]] | #teamgogo | 2026-12-16 | Last #teamgogo training of 2026: Nick Krem on AI search and Halo's Q1 2027 audit tool; Jason Dupree's 2027 outlook and two conversations; onboard your agents; Kristy's eXp Hub walkthrough (~56% of org joined); do more of what closed this year; Muse dashboards gift. Resumes Jan 6, 2027. |
 
 ---
 

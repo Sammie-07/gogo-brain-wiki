@@ -1,8 +1,8 @@
 ---
 type: entity
 tags: [person, ai, speaker, real-estate, agent-attraction]
-sources: ["[[Open to the Public — AI Twins and Avatar Videos with HeyGen (Audrey Van Zee, Oct 2026)]]", "[[teamgogo Training — eXpCon Tech Recap, eXp MCP Connectors and Halo AI Websites (Oct 2026)]]", "[[teamgogo Training — Kim Fraser on Farming, Open Houses and Listing Dominance in a Down Market, plus eXp MCP and REMLO (Oct 2026)]]", "[[Halo — The AI Website Agency You Run by Text (Nick Krem and Eric Post)]]", "[[teamgogo Training — Vija Williams on Cash-Offer Seller Leads, the Golden Minute and Multiple Exits (Nov 2026)]]", "[[teamgogo Training — Melissa Albert Builds a Seller Lead Website by Text with Halo (Nov 2026)]]", "[[teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]]"]
-updated: 2026-12-04
+sources: ["[[teamgogo Training — Halo AI Search, 2027 Mortgage Outlook, the eXp Hub and Muse Social Dashboards (Dec 2026)]]", "[[Open to the Public — AI Twins and Avatar Videos with HeyGen (Audrey Van Zee, Oct 2026)]]", "[[teamgogo Training — eXpCon Tech Recap, eXp MCP Connectors and Halo AI Websites (Oct 2026)]]", "[[teamgogo Training — Kim Fraser on Farming, Open Houses and Listing Dominance in a Down Market, plus eXp MCP and REMLO (Oct 2026)]]", "[[Halo — The AI Website Agency You Run by Text (Nick Krem and Eric Post)]]", "[[teamgogo Training — Vija Williams on Cash-Offer Seller Leads, the Golden Minute and Multiple Exits (Nov 2026)]]", "[[teamgogo Training — Melissa Albert Builds a Seller Lead Website by Text with Halo (Nov 2026)]]", "[[teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]]"]
+updated: 2026-12-17
 ---
 
 # Nick Krem
@@ -53,6 +53,9 @@ Framed AI as "the largest referral network in history" (74% trust AI over their 
 
 ## Dec 2, 2026 training
 Repeated the trust stat (74% trust AI over their best friend on a buying decision; 85% of Gen Z, 58% of Gen X) and shared 15 holiday prompts for [[Halo]] members.
+
+## Dec 16, 2026 training
+Asked agents whether their name shows up in ChatGPT, Claude, Perplexity or Gemini (test in a temporary chat); over 65% of Google searches end with zero clicks; "good GEO… is really just good SEO." Previewed Halo's Q1 2027 audit-and-fix tool and Google Business Profile posting. See [[teamgogo Training — Halo AI Search, 2027 Mortgage Outlook, the eXp Hub and Muse Social Dashboards (Dec 2026)]].
 
 ## Related
 

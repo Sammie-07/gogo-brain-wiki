@@ -9,6 +9,7 @@ tags:
   - automation
   - tracking
 sources:
+  - "[[The Circle Coaching — Clarity Call Walkthrough, Hourly Rate Math, Digital Products and Organic over Ads (de-identified)]]"
   - "[[The Circle Coaching — AI Search Optimization, ManyChat Keyword Funnels, One Website per Money Maker and No-Flyer Personal Branding (de-identified)]]"
   - "[[ChatGPT Controlling Your Browser — Social Media, CRM and Paperwork (Nathan, GoGetEm)]]"
   - "[[The Circle Coaching — Handling Criticism at the Top, Agent Attraction Targeting, Three-Tier Product Ladders and Burnout-Proof Scheduling (de-identified)]]"
@@ -78,7 +79,7 @@ sources:
   - "[[The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]]"
   - "[[teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]]"
   - "[[Instagram — 2026-12 (Gogo Bethke)]]"
-updated: 2026-12-15
+updated: 2026-12-17
 ---
 
 # Productivity
@@ -1057,6 +1058,9 @@ Kristy's top three tools from production: bookmarks, keyboard shortcuts, the cal
 
 ## "Start With One Job You Hate Doing Twice" (#teamgogo, Dec 2 2026)
 Guest Aaron's rule for handing work to an AI assistant ([[Muse]]): list everything that isn't a good use of your time, sort it into daily, weekly and per-task, then automate the repeat job you hate first. Keep your own hours for "signing new clients and putting in offers. Everything else is white noise." Ask for a start- and end-of-day report so you see what ran; "once you build it once, that's it." [[Gogo Bethke]] wants five-minute audio briefings rather than "17 pages"; [[Kristy Waker]] gets a morning digest of outstanding emails, invoices and priorities.
+
+## Hourly Rate Worked Example and Red Light / Green Light (Circle clarity call, Dec 2026)
+On a clarity call Gogo calculated a prospect's rate live: everything that came in over 12 months ÷ hours worked (≈2,080 a year at 40 hours; double it at 80). An owner working 80 hours came out near $360; Gogo's is about $4,200 on roughly 5-hour days, Monday to Wednesday. Then the month-long clipboard exercise: red light (someone else can do it, stop now) vs. green light ("I'm it": calls, events, speaking, podcasts, coaching). "You will never do anything below your hourly rate ever again." Every hour an owner spends on tech setup at $360 needs "one and a half customer… just to break even." See [[The Circle Coaching — Clarity Call Walkthrough, Hourly Rate Math, Digital Products and Organic over Ads (de-identified)]].
 
 ## Related
 

@@ -1,7 +1,7 @@
 ---
 type: entity
 tags: [organization, tool, ai, assistant, automation, meta]
-sources: ["[[teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]]", "[[Instagram — 2026-12 (Gogo Bethke)]]", "[[The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]]", "[[Meet Your New Business Partner — Muse AI (Gogo Bethke, GoGetEm)]]", "[[The Circle Coaching — Consistency Over the Roller Coaster, Multiple Income Streams, AI Assistants and Monthly Attraction Events (de-identified)]]"]
+sources: ["[[teamgogo Training — Halo AI Search, 2027 Mortgage Outlook, the eXp Hub and Muse Social Dashboards (Dec 2026)]]", "[[Recap and Audit Call (Gogo Bethke, GoGetEm)]]", "[[The Circle Coaching — Clarity Call Walkthrough, Hourly Rate Math, Digital Products and Organic over Ads (de-identified)]]", "[[The Circle Coaching — Muse Dashboards, Year-End Statement Audit, Picking Up the Phone and We Get What We Tolerate (de-identified)]]", "[[teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]]", "[[Instagram — 2026-12 (Gogo Bethke)]]", "[[The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]]", "[[Meet Your New Business Partner — Muse AI (Gogo Bethke, GoGetEm)]]", "[[The Circle Coaching — Consistency Over the Roller Coaster, Multiple Income Streams, AI Assistants and Monthly Attraction Events (de-identified)]]"]
 updated: 2026-12-17
 ---
 
@@ -28,6 +28,9 @@ Muse connects natively to Meta's apps (Instagram, Facebook, Messenger, WhatsApp)
 - Content-ideas dashboard (mock-up images, notes, done box) and a "stock trader" social dashboard that found ~90% of "partner" commenters never got the link (an extra opt-in step).
 - Privacy: no email that receives bank or password resets; NDAs and contracts outside its Drive. "Forget privacy if you want assistance."
 Sources: [[Meet Your New Business Partner — Muse AI (Gogo Bethke, GoGetEm)]], [[The Circle Coaching — Consistency Over the Roller Coaster, Multiple Income Streams, AI Assistants and Monthly Attraction Events (de-identified)]].
+
+## The Dashboards Gift and Third-Party Posting (Dec 14-16 2026 trainings)
+Gogo gave live attendees of [[The Circle]], [[GoGet'Em Community]] and [[#teamgogo]] her one-page prompt that builds the content-ideas and social-media dashboards after a short quiz (free for an hour, then sold; Team Gogo 20% off). Details: pillars are your money makers; three scheduled posts a day; notes become rules "until I tell you otherwise"; give it only a work phone or a curated photo folder, never your personal camera roll; views are entered by hand weekly. Posts her team scheduled from GoHighLevel got about 300 views vs. thousands posted natively; Muse-posted vs. manual showed no suppression so far. AI-made posts need Instagram's AI label. Next: a **top-producer dashboard** (GCI goal, collected, pending, transactions a month needed, lead-source pie chart, revenue share, expenses) for her 2027 part-time production series. Why: "I'm just going to build a system that solves my problem, my million ideas in a million different places." See [[teamgogo Training — Halo AI Search, 2027 Mortgage Outlook, the eXp Hub and Muse Social Dashboards (Dec 2026)]], [[Recap and Audit Call (Gogo Bethke, GoGetEm)]], [[The Circle Coaching — Muse Dashboards, Year-End Statement Audit, Picking Up the Phone and We Get What We Tolerate (de-identified)]].
 
 ## Related
 - [[AI for Real Estate]]

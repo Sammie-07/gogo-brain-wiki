@@ -1,8 +1,8 @@
 ---
 type: concept
 tags: [marketing, paid-advertising, google-ads, lead-generation, real-estate]
-sources: ["[[Google Ads Strategy for Realtors]]"]
-updated: 2026-04-16
+sources: ["[[The Circle Coaching — Clarity Call Walkthrough, Hourly Rate Math, Digital Products and Organic over Ads (de-identified)]]", "[[Google Ads Strategy for Realtors]]"]
+updated: 2026-12-17
 ---
 
 # Paid Advertising
@@ -105,6 +105,9 @@ Getting someone to your website once is not enough. **80% of buyers need 5+ touc
 Install both the Google pixel and Facebook pixel on your site. This captures every visitor's data — even those who don't fill out the form — so you can retarget them across platforms.
 
 Think of it like dating: a Google ad is the first date. You don't propose on the first date. You keep showing up.
+
+## Gogo's Organic-First Stance (Circle clarity call, Dec 2026)
+"I hate them." Ads never gave her a repeatable result; an early boot camp spent $500K to make $2.7M, "too much for me… I like to sleep like a baby." She boosts only to her own followers and hasn't run cold ads in about five years. If you do run ads, get a spend report twice a day and find where the funnel breaks: the ad, the page or checkout. Build organic instead: teach enough for free that people wonder what you do for money. See [[The Circle Coaching — Clarity Call Walkthrough, Hourly Rate Math, Digital Products and Organic over Ads (de-identified)]].
 
 ## Related
 
