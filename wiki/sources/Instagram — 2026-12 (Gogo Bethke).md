@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-16 (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-17 (UTC).
 
 ## Key Takeaways
 
@@ -122,6 +122,15 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **A year in review ([Reel](https://www.instagram.com/reel/DhBZ3RjTQio/)).** "I feel like I haven't done much this year.. Then I looked back, month by month." and "God is so good. I am so grateful for my family, my people, and this beautiful life we get to live."
 - Skipped (Dec 15-16): dashboard screenshot stories with follower/view counts (not hers to restate, and metrics conflict with confirmed figures), a reply-to-story screenshot from a follower.
 
+### Dec 16-17 (UTC) — $138,000 to $7,200 a month, "so different" from Duane, firing 2 VAs, and giving on her birthday
+
+- **The cost of a team, three ways ([post](https://www.instagram.com/p/DhBvUONk9aN/)).** Her son Coby opened her Amazon box of coloring books and said, "Mom, this is an AI coloring book." She says coloring "slows my mind down, helps me think." She understands why his generation hates AI (no privacy, can't tell real from AI, "seeing the world without experiencing it"), but they don't know "how much it cost our generation to build these businesses": **27 American employees would have been $138,000 a month; with trained VAs it came down to $27,000; with AI doing much of the work, $7,200.** "We put in the sweat equity, our own brain power, years of experience, and paid other people to help us." Their generation "is going to be able to work very little and build million dollar businesses." Closing: "Most real estate teams are not profitable. I used to run a business just to break even. Low cost, high profit, and a real life. Do you know what your team really costs you every month?"
+- **"I fired 2 VAs this year and got more done" ([post](https://www.instagram.com/p/DhDYjAqjxtM/)).** The two roles cost about $52,000 a year, and the work did not land back on her desk ("I never did those tasks myself. I saved money, that is the honest math"). AI handles drafts, scheduling, boards and follow-up lists, and "my AI even builds and manages all my websites now." Her week is "12 to 15 hours of only money-making activities."
+- **Opposites at home ([Reel](https://www.instagram.com/reel/DhCRWpAzNfZ/), story).** She and Duane "couldn't be any more different": he watches UFC fights, knives and trucks ("horsepower"); she sits with her ears plugged, watching Esther Hicks and coloring: "spiritual and sweet and quiet and something that feeds the mind and connects me to God." Asks followers what they do versus their spouse.
+- **Waking up to a scheduled feed ([story](https://www.instagram.com/stories/gogosrealestate/4054170550800344651)).** "It is like Christmas every morning": her [[Muse]] dashboard hands her a carousel, a regular post and story ideas, several of each; she reads the caption, adds a note to change one or approves it, and approved posts schedule themselves onto a calendar that is now weeks out. "My social just keeps happening exactly how I want it." In a follow-up she says she is scheduled to the end of December, so if she doesn't pick up her phone, posts still go out on time. Muse users who share it can earn a 20% affiliate payout (she built that in after people asked).
+- **Giving on her birthday ([story](https://www.instagram.com/stories/gogosrealestate/4054374578641646213)).** After a birthday facial, she says she doesn't need anything for her birthday (the 27th): "the later I am in life, the more I enjoy giving instead of getting," so she will post birthday specials and videos around the day.
+- Skipped (Dec 17): the $197 "Two Muse Dashboards" sales story and Reel (a product ad; the dashboards are already covered above).
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -156,3 +165,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Muse]] — Dec 15: the Content Ideas and Social Media dashboards she packaged as a copy-and-paste prompt
 - [[AI for Real Estate]] — Dec 15: Muse dashboards, "5 min every morning", approval-first posting
 - [[Gogo Bethke]] — Dec 15-16: "$200 to millions" 7 rules, year-in-review gratitude
+- [[Real Estate Teams]] — Dec 16-17: $138,000 / $27,000 / $7,200 monthly team-cost comparison; two VAs let go ($52K a year)
+- [[AI for Real Estate]] — Dec 16-17: AI now builds and manages her websites; 12-15 hour week; scheduled-feed Muse routine
+- [[Muse]] — Dec 17: daily approve-and-schedule routine, scheduled through December, 20% affiliate
+- [[Gogo Bethke]] — Dec 16-17: Duane/Gogo "so different", coloring and Esther Hicks, birthday as a time for giving
