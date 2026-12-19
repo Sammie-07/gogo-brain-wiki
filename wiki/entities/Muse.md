@@ -2,7 +2,7 @@
 type: entity
 tags: [organization, tool, ai, assistant, automation, meta]
 sources: ["[[teamgogo Training — Halo AI Search, 2027 Mortgage Outlook, the eXp Hub and Muse Social Dashboards (Dec 2026)]]", "[[Recap and Audit Call (Gogo Bethke, GoGetEm)]]", "[[The Circle Coaching — Clarity Call Walkthrough, Hourly Rate Math, Digital Products and Organic over Ads (de-identified)]]", "[[The Circle Coaching — Muse Dashboards, Year-End Statement Audit, Picking Up the Phone and We Get What We Tolerate (de-identified)]]", "[[teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]]", "[[Instagram — 2026-12 (Gogo Bethke)]]", "[[The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]]", "[[Meet Your New Business Partner — Muse AI (Gogo Bethke, GoGetEm)]]", "[[The Circle Coaching — Consistency Over the Roller Coaster, Multiple Income Streams, AI Assistants and Monthly Attraction Events (de-identified)]]"]
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # Muse
@@ -44,3 +44,6 @@ After two days building them for herself, Gogo shared a copy-and-paste prompt th
 
 ## Daily Approve-and-Schedule Routine (Dec 17 2026 Instagram)
 Gogo describes waking up "like Christmas": her Muse dashboard delivers a real carousel, a regular post and story ideas (several of each); she reads the caption, adds a note if she wants a change or approves it, and approved posts go to a schedule shown on a calendar weeks out. She was scheduled to the end of December, so her posting continues if she doesn't touch her phone. She added a 20% affiliate payout for people who share it. Source: [[sources/Instagram — 2026-12 (Gogo Bethke)]].
+
+## Customizable, Spanish-Capable, Personalizable (Dec 17-18 2026 Instagram)
+Gogo says the social-media dashboard is "fully customizable" because "your brand is your brand": a team member now has it creating in Spanish, which Gogo hadn't anticipated. Users get "the base, the foundation," then add their own pieces (buyer's and seller's guides). You approve; it posts on a schedule, and "it doesn't hurt your views because it's a meta product." Her close: if you're tired of creating content and want "freedom in 2027," she's got you. Source: [[Instagram — 2026-12 (Gogo Bethke)]].

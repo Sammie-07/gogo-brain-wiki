@@ -2,7 +2,7 @@
 type: concept
 tags: [agent-attraction, co-sponsorship, revenue-share, exp-realty, teams, real-estate-math, lead-generation]
 sources: ["[[The Circle Coaching — Muse Dashboards, Year-End Statement Audit, Picking Up the Phone and We Get What We Tolerate (de-identified)]]", "[[teamgogo Training — Halo AI Search, 2027 Mortgage Outlook, the eXp Hub and Muse Social Dashboards (Dec 2026)]]", "[[The Circle Coaching — Team Accountability and Firing, Team Profitability, AI Agents and Idea Pipelines, and Stage CTAs (de-identified)]]", "[[Top Negotiation Objections in Real Estate (Austin Rankin, Curt Shewell and Leila Modetz, GoGetEm)]]", "[[teamgogo Training — eXpCon Tech Recap, eXp MCP Connectors and Halo AI Websites (Oct 2026)]]", "[[The Circle Coaching — AI Search Optimization, ManyChat Keyword Funnels, One Website per Money Maker and No-Flyer Personal Branding (de-identified)]]", "[[The Circle Coaching — Handling Criticism at the Top, Agent Attraction Targeting, Three-Tier Product Ladders and Burnout-Proof Scheduling (de-identified)]]", "[[CoWithGogo — The Co-Sponsor System and the Agent-Attraction Website (Gogo Bethke)]]", "[[How Does Co-Sponsorship Work at eXp]]", "[[The Circle Coaching — Post-Close Farming, Sponsor Onboarding and Brand Naming (de-identified)]]", "[[The Circle Coaching — Agent-Attraction Video, Enrollment Calls, Speaking and Team Leadership (de-identified)]]", "[[The Circle Coaching — Peer-Led Calls, the Attraction Page, Downline Community and Delegation Rules (de-identified)]]", "[[Instagram — 2026-10 (Gogo Bethke)]]", "[[Instagram — 2026-11 (Gogo Bethke)]]", "[[The Circle Coaching — Achievers Live in the Future, a Busy Producer's Agent Attraction System and a Grok Bot per VA (de-identified)]]", "[[Instagram — 2026-12 (Gogo Bethke)]]", "[[teamgogo Training — Curt Shewell on Agent Attraction Talk Tracks, the Three Lists and MOPFI (Dec 2026)]]", "[[The Circle Coaching — Consistency Over the Roller Coaster, Multiple Income Streams, AI Assistants and Monthly Attraction Events (de-identified)]]"]
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Co-Sponsorship and the Agent-Attraction Website System
@@ -205,3 +205,6 @@ Gogo offers a Rolex to any agent she personally sponsors who brings 100 personal
 ## "A bigger room" for producers (Instagram, Dec 10 2026)
 
 Positioning for high producers: they "are not looking for a rescue" but a bigger room with better opportunities, systems and support that respects the business they built; "If you produce $2M to $10M a year, you should not have to shrink to fit your brokerage." Source: [[Instagram — 2026-12 (Gogo Bethke)]].
+
+## "Cap Math" Before January (Dec 18 2026 Instagram)
+"January is switching season. It is when agents move. The smart ones run their numbers first. Same house, same split, same sales. The only difference is the cap, and the cap was worth $20,000 in one year." She adds that ICON hands the $16,000 cap back in stock, "working SMART, investing while you sell"; the CTA is to comment PARTNER. Source: [[Instagram — 2026-12 (Gogo Bethke)]].

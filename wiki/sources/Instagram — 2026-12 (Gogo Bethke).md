@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-17 (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-18 (UTC).
 
 ## Key Takeaways
 
@@ -131,6 +131,14 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **Giving on her birthday ([story](https://www.instagram.com/stories/gogosrealestate/4054374578641646213)).** After a birthday facial, she says she doesn't need anything for her birthday (the 27th): "the later I am in life, the more I enjoy giving instead of getting," so she will post birthday specials and videos around the day.
 - Skipped (Dec 17): the $197 "Two Muse Dashboards" sales story and Reel (a product ad; the dashboards are already covered above).
 
+### Dec 17-18 (UTC) — Muse dashboards in Spanish, "the elves tried to kidnap me", and cap math
+
+- **Fully customizable, even in Spanish ([story](https://www.instagram.com/stories/gogosrealestate/4054385254713954634), [story](https://www.instagram.com/stories/gogosrealestate/4054385872979525890)).** Showing a team member's use of her social-media dashboard (spoken, machine-read): "your brand is your brand. That's how you generate the traffic... Your people are totally different than my people." She hadn't thought anyone would want to target in Spanish, but "her social media creator now creates in Spanish for her." Pitch: "You'll never have to think about what you want to post ever again" (carousel, reel, picture or story); you approve, it posts on a schedule, and "it doesn't hurt your views because it's a meta product." Closes: if you're tired of creating content and want "freedom in 2027," she's got you.
+- **Personalizing on top of the foundation ([story](https://www.instagram.com/stories/gogosrealestate/4055021183702991111)).** Users get "the base, the foundation," then personalize it further (buyer's guides, seller's guides). "I'm thankful for the Lord for giving me this idea and I was able to create it in a way that you can continue your own creation and then personalize it to benefit your business." Another story pairs a screenshot of a user asking for a link to share with partners with "Nothing says more about your product than people want to tell their friends about it" (the 20% affiliate is already noted above).
+- **Elf Reel ([Reel](https://www.instagram.com/reel/DhEVu1FT_OF/)).** "Please stop asking Santa for an awesome Realtor. The elves have tried to kidnap me 3x this week. I am just trying to get my work done over here!" She flags it as AI-made: "The elves are not real, but the struggle felt very real."
+- **Cap math before January ([post](https://www.instagram.com/p/DhF61iQjoqk/)).** "January is switching season. It is when agents move. The smart ones run their numbers first. Same house, same split, same sales. The only difference is the cap, and the cap was worth $20,000 in one year." Plus ICON, where eXp returns the $16,000 cap in stock: "That is working SMART, investing while you sell." Comment PARTNER to talk eXp.
+- Skipped (Dec 17-18): dashboard analytics screenshot with audience numbers, follower testimonial screenshots and DMs (others' words), a "cold in FL" sign meme, a shopping-tag story with no text of her own.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -169,3 +177,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[AI for Real Estate]] — Dec 16-17: AI now builds and manages her websites; 12-15 hour week; scheduled-feed Muse routine
 - [[Muse]] — Dec 17: daily approve-and-schedule routine, scheduled through December, 20% affiliate
 - [[Gogo Bethke]] — Dec 16-17: Duane/Gogo "so different", coloring and Esther Hicks, birthday as a time for giving
+- [[Muse]] — Dec 17-18: customizable and Spanish-capable dashboards, base-plus-personalization, "freedom in 2027"
+- [[AI for Real Estate]] — Dec 17-18: approve-and-schedule social posting as a "meta product" that doesn't hurt views
+- [[Co-Sponsorship and Agent Attraction System]] — Dec 18: "cap math" switching-season post ($20,000 cap difference, ICON $16K back in stock)
+- [[Gogo Bethke]] — Dec 17: gratitude for the idea, AI elf Christmas Reel
