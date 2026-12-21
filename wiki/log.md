@@ -1153,3 +1153,6 @@ Weekly trainings auto-ingest. (1) The Circle Coaching — Clarity Call Walkthrou
 
 ## [2026-12-20] ingest | Instagram captions and stories through 2026-12-19
 9 captions and 18 stories (2026-12-18 19:49 to 2026-12-19 22:55 UTC; 27 entries total). Extended Instagram — 2026-12; updated Muse, AI for Real Estate, Mindset and Gogo Bethke. Skipped the $197 Muse sales offer, analytics screenshots, reshared songs and clips, and tagged private individuals; no Circle numbers.
+
+## [2026-12-21] ingest | Instagram captions and stories through 2026-12-20
+5 captions and 25 stories (2026-12-20 00:17 to 23:17 UTC; 30 entries total). Extended Instagram — 2026-12; updated Real Estate Teams and Gogo Bethke. Skipped graphics, reshared songs and clips, other people's content and tagged private individuals; no Circle numbers.

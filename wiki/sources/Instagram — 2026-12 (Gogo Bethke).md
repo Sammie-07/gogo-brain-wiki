@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-18 (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-20 (UTC).
 
 ## Key Takeaways
 
@@ -149,6 +149,15 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **Birthday humor and small life notes.** A "December baby" Capricorn Reel ([Reel](https://www.instagram.com/reel/DhIx-EnTywc/)) captioned "Yeapppp"; a story about a new outfit that makes her feel "like a teenager" (Florida is "freezing right now") while she takes a friend for a Tesla ride because the friend is thinking of buying one; a thank-you to her eXp sponsor Curt Shewell for a Christmas gift: "An amazing eXp sponsor is hard to find, and I found the best one!" ([post](https://www.instagram.com/p/DhG_6Y9GzIA/)); a year-in-review Reel: "Wow this was another busy year" ([Reel](https://www.instagram.com/reel/DhJW2jQTuRy/)).
 - Skipped (Dec 18-19): analytics screenshot with audience numbers and a client's account tag, a "Muse" comment-keyword sales Reel, a Bunco-night title card, reshared song and dance clips, music and lip-sync stories, a jigsaw clip and shopping-aisle clips with no speech, and tags of private individuals.
 
+### Dec 20 (UTC) — A $4 billion year, men and smart women, Friendsmas and Florence
+
+- **A $4 billion year in a down market ([Reel](https://www.instagram.com/reel/DhLhsfeTLN3/)).** "Let your imagination go wild. And let reality surprise you. Never in a million years would have I ever think that one day @teamgogofamily will close over $4Billion dollars in real estate. And that's in a shitty year. Transactions are down nation wide for everyone but us!! We have grown in agent count, we have grown in transaction, and in volume." Her gratitude is for the agents: "that means all my #teamgogo agent partners had an amazing year."
+- **When a room finds out the woman is smart ([post](https://www.instagram.com/p/DhLIiCfGwog/)).** "Why do men get weird and uncomfortable when they realize the woman is smart? Why do they assume otherwise at 1st." She was "just fine as part of the conversation UNTIL this guy told them who I was and the numbers we pull and then it became weird," and the investors "didn't know how to form the next sentence." She jokes she'd never find a husband on the dating scene, and asks other women if it happens to them.
+- **Work hard, play louder ([post](https://www.instagram.com/p/DhLFcraEzKu/)).** "Louder Than Life reminded me that the woman who builds businesses all week also loves sitting on festival grass, throwing up rock horns, and singing along with thousands of strangers. Work hard. Play louder."
+- **Florence ([post](https://www.instagram.com/p/DhMEGszD6CS/)).** "Some days are not about building anything. They are about being somewhere beautiful with someone you love and letting the day carry you." She asks followers for a favorite city to get lost in.
+- **Friendsmas with the "boy moms" (stories, spoken and on-screen, machine-read).** After church, a group of mothers whose sons became friends at their middle school holds a yearly "Friendsmas": matching red polka-dot pajamas, a $50-and-under "favorite things" gift swap, and a Publix trip in the pajamas ("resolution for 2027"). She is introduced as Duke's mom, originally from Romania and Michigan. A friends' slide describes her as the visionary who is "always filming, always shopping" and pushing the group to build something beyond the 9 to 5 (their words, not hers). She also notes Tampa feeling like Michigan in the cold, and that Duane "says" calling it "socials" makes her old.
+- Skipped (Dec 20): a Belgian-house graphic and mirrored-text stills, a worship-song reshare, other people's cooking and Christmas clips, a shoe joke post, and tags of private individuals.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -195,3 +204,5 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[AI for Real Estate]] — Dec 18-19: AI-made Santa video at ~14,000 views, no-third-party-posting reasoning
 - [[Gogo Bethke]] — Dec 18-19: Bunco with the neighborhood ladies, "You do not have to earn a slow Saturday", "You are MAGIC"
 - [[Mindset]] — Dec 19: permission to rest
+- [[Real Estate Teams]] — Dec 20: Team Gogo closing over $4 billion in a down year while agent count, transactions and volume grew
+- [[Gogo Bethke]] — Dec 20: smart-woman-in-the-room post, Louder Than Life, Florence, Friendsmas with the boy moms
