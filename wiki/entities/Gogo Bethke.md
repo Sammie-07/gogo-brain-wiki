@@ -337,6 +337,13 @@ Sources: [[teamgogo Training — Curt Shewell on Agent Attraction Talk Tracks, t
 - Her youngest graduates high school in June 2027; her parents and sister will visit; she has a new puppy. A recent viral video was Duane filming their argument over a bathroom rug.
 - Sources: [[teamgogo Training — Halo AI Search, 2027 Mortgage Outlook, the eXp Hub and Muse Social Dashboards (Dec 2026)]], [[Recap and Audit Call (Gogo Bethke, GoGetEm)]], [[The Circle Coaching — Clarity Call Walkthrough, Hourly Rate Math, Digital Products and Organic over Ads (de-identified)]].
 
+## Dec 21 2026 (Instagram)
+- Christmas presents in the house, including matching real-leather purses with a family member ("We can go to church together with our matching purses").
+- Finally got her overdue hair appointment: "I'll be pretty again for my bday."
+- Postponed-decision prompt: see [[Productivity]].
+
+Source: [[Instagram — 2026-12 (Gogo Bethke)]].
+
 ## Related
 
 - [[wiki/entities/#teamgogo]]

@@ -79,7 +79,7 @@ sources:
   - "[[The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]]"
   - "[[teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]]"
   - "[[Instagram — 2026-12 (Gogo Bethke)]]"
-updated: 2026-12-17
+updated: 2026-12-21
 ---
 
 # Productivity
@@ -1061,6 +1061,9 @@ Guest Aaron's rule for handing work to an AI assistant ([[Muse]]): list everythi
 
 ## Hourly Rate Worked Example and Red Light / Green Light (Circle clarity call, Dec 2026)
 On a clarity call Gogo calculated a prospect's rate live: everything that came in over 12 months ÷ hours worked (≈2,080 a year at 40 hours; double it at 80). An owner working 80 hours came out near $360; Gogo's is about $4,200 on roughly 5-hour days, Monday to Wednesday. Then the month-long clipboard exercise: red light (someone else can do it, stop now) vs. green light ("I'm it": calls, events, speaking, podcasts, coaching). "You will never do anything below your hourly rate ever again." Every hour an owner spends on tech setup at $360 needs "one and a half customer… just to break even." See [[The Circle Coaching — Clarity Call Walkthrough, Hourly Rate Math, Digital Products and Organic over Ads (de-identified)]].
+
+## Price the Waiting (Instagram, Dec 21 2026)
+Postponed decisions are not free: "A hire. A launch. A person you know is not the right fit. Waiting has a cost too. Your time, your team, your sleep." Her method: "Name it. Price the waiting. Pick the date." Write the decision in one sentence, what another month costs you, the date you will decide, and one next step you can take today. She calls this the honest work done weekly in [[The Circle]]. Source: [[Instagram — 2026-12 (Gogo Bethke)]].
 
 ## Related
 

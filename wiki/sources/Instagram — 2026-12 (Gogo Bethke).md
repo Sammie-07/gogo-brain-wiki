@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-20 (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-21 (UTC).
 
 ## Key Takeaways
 
@@ -158,6 +158,13 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **Friendsmas with the "boy moms" (stories, spoken and on-screen, machine-read).** After church, a group of mothers whose sons became friends at their middle school holds a yearly "Friendsmas": matching red polka-dot pajamas, a $50-and-under "favorite things" gift swap, and a Publix trip in the pajamas ("resolution for 2027"). She is introduced as Duke's mom, originally from Romania and Michigan. A friends' slide describes her as the visionary who is "always filming, always shopping" and pushing the group to build something beyond the 9 to 5 (their words, not hers). She also notes Tampa feeling like Michigan in the cold, and that Duane "says" calling it "socials" makes her old.
 - Skipped (Dec 20): a Belgian-house graphic and mirrored-text stills, a worship-song reshare, other people's cooking and Christmas clips, a shoe joke post, and tags of private individuals.
 
+### Dec 21 (UTC) — Your brokerage should make you money, and "price the waiting"
+
+- **Brokerage math post** ([permalink](https://www.instagram.com/p/DhNpRrODCE2/)): "Your brokerage should make you money, not cost you money. Splits, fees, and caps add up fast, and most agents never add them up at all." eXp now lets an agent choose two sponsors, so Gogo and a co-sponsor partner can both be their business partners. CTA: comment PARTNER.
+- **"What decision have you postponed for 30 days?"** (story series): "A hire. A launch. A person you know is not the right fit. Waiting has a cost too. Your time, your team, your sleep." Her method: "Name it. Price the waiting. Pick the date." Write the decision in one sentence, what another month costs you, the date you will decide, and one next step you can take today. She notes this is the honest work done weekly in [[The Circle]].
+- **Life:** a Christmas-present moment with a family member and matching real-leather purses ("we can go to church together with our matching purses"); finally got her hair done "for my bday" (stories).
+- Skipped (Dec 21): reshared song clips, a boy-moms Reel tagging another person, a blank/sticker story and tags of private individuals.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -206,3 +213,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Mindset]] — Dec 19: permission to rest
 - [[Real Estate Teams]] — Dec 20: Team Gogo closing over $4 billion in a down year while agent count, transactions and volume grew
 - [[Gogo Bethke]] — Dec 20: smart-woman-in-the-room post, Louder Than Life, Florence, Friendsmas with the boy moms
+- [[Co-Sponsorship and Agent Attraction System]] — Dec 21: "your brokerage should make you money" and choosing two sponsors at eXp
+- [[Productivity]] — Dec 21: "Name it. Price the waiting. Pick the date." decision-deadline method
+- [[Mindset]] — Dec 21: waiting has a cost
+- [[Gogo Bethke]] — Dec 21: Christmas presents and matching purses, hair done before her birthday
