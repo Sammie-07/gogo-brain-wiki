@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-21 (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-22 (UTC).
 
 ## Key Takeaways
 
@@ -165,6 +165,15 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **Life:** a Christmas-present moment with a family member and matching real-leather purses ("we can go to church together with our matching purses"); finally got her hair done "for my bday" (stories).
 - Skipped (Dec 21): reshared song clips, a boy-moms Reel tagging another person, a blank/sticker story and tags of private individuals.
 
+### Dec 22 (UTC) — A second lane, three years of investing, and "you be weird"
+
+- **"If you stopped selling for 90 days, would your brokerage still pay you?" ([Reel](https://www.instagram.com/reel/DhQxjn6sBFa/)).** She asked herself that "after years of believing the next closing was the plan." Early in the marriage Duane "worked and carried our family while I stayed home with Coby and Duke"; "I know what it feels like when one income has to hold everything. Later, my business grew enough for me to retire him, but I never forgot that pressure." For producers doing $2M to $10M, she says build a second lane: attract agents you would actually help, teach them what works, and let revenue share reward that leadership. It "comes from eXp's side, not the agent's commission, and it is never guaranteed." Quote: "You do not need a backup plan when life is easy. You need it built before life gets loud." CTA: comment PARTNER.
+- **"$5M portfolio in 3 years" ([Reel](https://www.instagram.com/reel/DhQ746IzoOk/)).** "This is what we are going to retire on. Do you have your plan?"
+- **Three years of investing (stories, spoken, machine-read).** Outside their primary residence they owned no real estate until 2023, when they bought a beachfront Airbnb condo; a cost segregation that year saved over $100,000 in taxes, and it is now worth almost three quarters of a million dollars. In three years they are on their eighth property. Her advice to agents: "You can't keep chasing the next transaction, or there's no end to the game. You're gonna burn out, and you're gonna have nothing to show" after 20-30 years, so make investing the 2027 goal. They were scared at first, but most of these properties pay for themselves, and agents can roll a commission into the down payment. "Start investing because that is the only way to not worry about your future." The family pitches in on the properties (their oldest power-washed the rug).
+- **Ego homework and vacation (story).** "I'm officially on vacation!! Good bye 2026!!" After her last call with coaching clients she gave them a 10-step year-end homework "to interview your EGO. So next year the little monkey on their shoulder shuts up."
+- **Live in your "pink little lalaland" (story).** On doom-and-gloom media and AI fear: "just don't watch it, guys. Just set your goals and just live in your pink little bubble and go for your dreams." Most people are "paying their bills and going from a Monday to a Tuesday. So don't let them advise you. You be weird. You stick out. You be you, boo."
+- Skipped (Dec 22): friends visiting the Airbnb, a tagged-photo story, and tags of private individuals.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -217,3 +226,8 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Productivity]] — Dec 21: "Name it. Price the waiting. Pick the date." decision-deadline method
 - [[Mindset]] — Dec 21: waiting has a cost
 - [[Gogo Bethke]] — Dec 21: Christmas presents and matching purses, hair done before her birthday
+- [[Co-Sponsorship and Agent Attraction System]] — Dec 22: the "second lane" for $2M-$10M producers; revenue share is not guaranteed
+- [[Wealth Building]] — Dec 22: 2023 first investment property, cost segregation saved $100K+, eight properties in three years, "start investing" 2027 goal
+- [[Tax Strategy]] — Dec 22: cost segregation on the first Airbnb saved over $100,000
+- [[Mindset]] — Dec 22: "interview your EGO" homework, "live in your pink little bubble", "You be weird"
+- [[Gogo Bethke]] — Dec 22: Duane carried the family while she was home with Coby and Duke, $5M portfolio retirement plan, on vacation for 2026

@@ -2,7 +2,7 @@
 type: concept
 tags: [agent-attraction, co-sponsorship, revenue-share, exp-realty, teams, real-estate-math, lead-generation]
 sources: ["[[The Circle Coaching — Muse Dashboards, Year-End Statement Audit, Picking Up the Phone and We Get What We Tolerate (de-identified)]]", "[[teamgogo Training — Halo AI Search, 2027 Mortgage Outlook, the eXp Hub and Muse Social Dashboards (Dec 2026)]]", "[[The Circle Coaching — Team Accountability and Firing, Team Profitability, AI Agents and Idea Pipelines, and Stage CTAs (de-identified)]]", "[[Top Negotiation Objections in Real Estate (Austin Rankin, Curt Shewell and Leila Modetz, GoGetEm)]]", "[[teamgogo Training — eXpCon Tech Recap, eXp MCP Connectors and Halo AI Websites (Oct 2026)]]", "[[The Circle Coaching — AI Search Optimization, ManyChat Keyword Funnels, One Website per Money Maker and No-Flyer Personal Branding (de-identified)]]", "[[The Circle Coaching — Handling Criticism at the Top, Agent Attraction Targeting, Three-Tier Product Ladders and Burnout-Proof Scheduling (de-identified)]]", "[[CoWithGogo — The Co-Sponsor System and the Agent-Attraction Website (Gogo Bethke)]]", "[[How Does Co-Sponsorship Work at eXp]]", "[[The Circle Coaching — Post-Close Farming, Sponsor Onboarding and Brand Naming (de-identified)]]", "[[The Circle Coaching — Agent-Attraction Video, Enrollment Calls, Speaking and Team Leadership (de-identified)]]", "[[The Circle Coaching — Peer-Led Calls, the Attraction Page, Downline Community and Delegation Rules (de-identified)]]", "[[Instagram — 2026-10 (Gogo Bethke)]]", "[[Instagram — 2026-11 (Gogo Bethke)]]", "[[The Circle Coaching — Achievers Live in the Future, a Busy Producer's Agent Attraction System and a Grok Bot per VA (de-identified)]]", "[[Instagram — 2026-12 (Gogo Bethke)]]", "[[teamgogo Training — Curt Shewell on Agent Attraction Talk Tracks, the Three Lists and MOPFI (Dec 2026)]]", "[[The Circle Coaching — Consistency Over the Roller Coaster, Multiple Income Streams, AI Assistants and Monthly Attraction Events (de-identified)]]"]
-updated: 2026-12-21
+updated: 2026-12-23
 ---
 
 # Co-Sponsorship and the Agent-Attraction Website System
@@ -211,3 +211,7 @@ Positioning for high producers: they "are not looking for a rescue" but a bigger
 
 ## "Your brokerage should make you money" (Instagram, Dec 21 2026)
 "Your brokerage should make you money, not cost you money. Splits, fees, and caps add up fast, and most agents never add them up at all." She notes that at eXp an agent can now choose two sponsors, with Gogo and co-sponsor Krista Mashore as business partners. CTA: comment PARTNER. Source: [[Instagram — 2026-12 (Gogo Bethke)]].
+
+## A second lane for producers (Instagram, Dec 22 2026)
+
+"If you stopped selling for 90 days, would your brokerage still pay you?" For agents doing $2M-$10M, Gogo says build a second lane: attract agents you would actually help, teach them what works, and let revenue share reward that leadership. It comes from eXp's side, not the agent's commission, and "it is never guaranteed. It depends on real people and real production." Her motive is personal: when Duane carried the family on one income, she learned the pressure; "You need it built before life gets loud." Source: [[Instagram — 2026-12 (Gogo Bethke)]].
