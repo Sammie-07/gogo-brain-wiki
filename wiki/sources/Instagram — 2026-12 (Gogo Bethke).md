@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-22 (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-23 (UTC).
 
 ## Key Takeaways
 
@@ -174,6 +174,13 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **Live in your "pink little lalaland" (story).** On doom-and-gloom media and AI fear: "just don't watch it, guys. Just set your goals and just live in your pink little bubble and go for your dreams." Most people are "paying their bills and going from a Monday to a Tuesday. So don't let them advise you. You be weird. You stick out. You be you, boo."
 - Skipped (Dec 22): friends visiting the Airbnb, a tagged-photo story, and tags of private individuals.
 
+### Dec 23 (UTC) — Outgrowing the role that built the business, and homemade mayo
+
+- **"That sentence would have scared the earlier version of me." ([post](https://www.instagram.com/p/DhSzJE_j5-F/)).** "For a long time, closings were the proof that I was working. If I was not personally in every deal, I wondered what my value was." Today she leads #teamgogo, teaches entrepreneurs and realtors to build systems and coaches women owners through decisions that affect whole teams: "I did not step away from the work. My responsibility got bigger." On growth: "The role that built your business may not be the role that lets it grow. You can be grateful for a season and still be honest that you have outgrown it." Closing line: "Sometimes it is how you lead."
+- **Homemade mayo ([Reel](https://www.instagram.com/reel/DhTp1dZTYWy/) and stories, spoken, machine-read).** She makes organic mayo from three ingredients (yolk, organic olive oil from Italy, salt), pouring the oil very slowly while stirring, even though Duane reminds her a machine can do it: "I want to be like my grandma." In the Reel: "Let's go back in time when it comes to home made foods in 2027." On cooking for the holidays: "I show my love to my family by cooking."
+- **Hungarian cooking (story).** When she cooks she cooks Hungarian; that night's dish was cabbage in the crock pot with smoked pork hocks, which sent them to Publix.
+- Skipped (Dec 23): a story chatting about a TV show the couple watched, and a duplicate mayo story.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -231,3 +238,5 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Tax Strategy]] — Dec 22: cost segregation on the first Airbnb saved over $100,000
 - [[Mindset]] — Dec 22: "interview your EGO" homework, "live in your pink little bubble", "You be weird"
 - [[Gogo Bethke]] — Dec 22: Duane carried the family while she was home with Coby and Duke, $5M portfolio retirement plan, on vacation for 2026
+- [[Mindset]] — Dec 23: "the role that built your business may not be the role that lets it grow"
+- [[Gogo Bethke]] — Dec 23: closings no longer her proof of value, leads #teamgogo and coaches women owners; cooks Hungarian and homemade mayo as love for family
