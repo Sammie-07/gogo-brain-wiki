@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-23 (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-24 (UTC).
 
 ## Key Takeaways
 
@@ -181,6 +181,12 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **Hungarian cooking (story).** When she cooks she cooks Hungarian; that night's dish was cabbage in the crock pot with smoked pork hocks, which sent them to Publix.
 - Skipped (Dec 23): a story chatting about a TV show the couple watched, and a duplicate mayo story.
 
+### Dec 24 (UTC) — Christmas Eve and her mom's birthday
+
+- **Her mom's birthday ([post](https://www.instagram.com/p/DhVnwbMmxs3/)).** "My poor mom has competed with Jesus for her bday her whole life." Born on the 24th, but under communism you were not allowed to be born on a holiday, so her mom's birth certificate says the 23rd: "LOL #onlyincmunism." She can't be with her mom for the birthday, so she used AI to put their photo from last summer into a Christmas setting and asked followers to help wish her mom a happy birthday ("Boldog Születésnapot... Szeretlek Anyu"). A story has her singing the Hungarian birthday song. This echoes her Nov 7 post that she hasn't been home for Christmas or her mom's birthday in 23 years.
+- **Christmas Eve (Reels and stories).** A "Merry Christmas Eve from my family to yours" Reel with the family singing "Silent Night," a bulldog-lovers Christmas Reel, a "Happy Wrapping" story (the bulldog insisting on attention while she wraps), a story missing her parents and family in Romania/Hungary, and "Off to church" that evening.
+- Skipped (Dec 24): tags of private individuals.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -240,3 +246,4 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Gogo Bethke]] — Dec 22: Duane carried the family while she was home with Coby and Duke, $5M portfolio retirement plan, on vacation for 2026
 - [[Mindset]] — Dec 23: "the role that built your business may not be the role that lets it grow"
 - [[Gogo Bethke]] — Dec 23: closings no longer her proof of value, leads #teamgogo and coaches women owners; cooks Hungarian and homemade mayo as love for family
+- [[Gogo Bethke]] — Dec 24: her mom's birthday on Christmas Eve (communist-era birth certificate quirk), AI Christmas photo, missing family abroad, church on Christmas Eve

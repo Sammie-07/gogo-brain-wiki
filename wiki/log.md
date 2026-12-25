@@ -1165,3 +1165,6 @@ Weekly trainings auto-ingest. (1) The Circle Coaching — Clarity Call Walkthrou
 
 ## [2026-12-24] ingest | Instagram captions and stories through 2026-12-23
 2 captions and 3 stories (2026-12-23 14:04 to 22:03 UTC; 5 entries total). Extended Instagram — 2026-12; updated Mindset and Gogo Bethke. Skipped a TV-show chat story and a duplicate mayo story; no Circle numbers.
+
+## [2026-12-25] ingest | Instagram captions and stories through 2026-12-24
+3 captions and 5 stories (2026-12-24 15:03 to 20:40 UTC; 8 entries total). Extended Instagram — 2026-12; updated Gogo Bethke. Skipped a carol sing-along transcript detail and tagged private individuals; no Circle numbers.
