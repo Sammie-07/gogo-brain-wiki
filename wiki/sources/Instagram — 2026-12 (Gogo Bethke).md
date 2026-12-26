@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-24 (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-25 (UTC).
 
 ## Key Takeaways
 
@@ -187,6 +187,10 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **Christmas Eve (Reels and stories).** A "Merry Christmas Eve from my family to yours" Reel with the family singing "Silent Night," a bulldog-lovers Christmas Reel, a "Happy Wrapping" story (the bulldog insisting on attention while she wraps), a story missing her parents and family in Romania/Hungary, and "Off to church" that evening.
 - Skipped (Dec 24): tags of private individuals.
 
+### Dec 25 (UTC) — Christmas Day faith
+- Church on Christmas morning ("Off to church"). Her Reel caption was just the verse [Matthew 19:26](https://www.instagram.com/reel/DhYgEATz4hl/) with #god #amen, and she posted a story reading a short poem aloud: "Every door was locked, every hope denied, but then I heard a whisper, soft and clear, with God all things are possible right here."
+- Skipped (Dec 25): lake cabin Airbnb listing screenshot (already covered), a TV-guide screenshot story, and a bulldog Merry Christmas caption.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -247,3 +251,4 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Mindset]] — Dec 23: "the role that built your business may not be the role that lets it grow"
 - [[Gogo Bethke]] — Dec 23: closings no longer her proof of value, leads #teamgogo and coaches women owners; cooks Hungarian and homemade mayo as love for family
 - [[Gogo Bethke]] — Dec 24: her mom's birthday on Christmas Eve (communist-era birth certificate quirk), AI Christmas photo, missing family abroad, church on Christmas Eve
+- [[Gogo Bethke]] — Dec 25: Christmas Day church, Matthew 19:26 and "with God all things are possible"
