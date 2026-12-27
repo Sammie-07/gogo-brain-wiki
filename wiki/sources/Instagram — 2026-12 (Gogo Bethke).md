@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-25 (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-26 (UTC).
 
 ## Key Takeaways
 
@@ -191,6 +191,21 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - Church on Christmas morning ("Off to church"). Her Reel caption was just the verse [Matthew 19:26](https://www.instagram.com/reel/DhYgEATz4hl/) with #god #amen, and she posted a story reading a short poem aloud: "Every door was locked, every hope denied, but then I heard a whisper, soft and clear, with God all things are possible right here."
 - Skipped (Dec 25): lake cabin Airbnb listing screenshot (already covered), a TV-guide screenshot story, and a bulldog Merry Christmas caption.
 
+### Dec 26 (UTC) — Birthday week: 45 lessons from 45 years
+
+- **Turning 45 on the beach.** A Reel: "Turning 45 on the beach tomorrow. Very much a #capricorn" ([Reel](https://www.instagram.com/reel/Dha-91lz5Rh/)); another: "2027 here I come" ([Reel](https://www.instagram.com/reel/Dha6ZYTTpxx/)). Her birthday wish: "I just want to wake up on the beach and have a heart to heart with God… that's all I want. And I think this place is PERFECT" ([Reel](https://www.instagram.com/reel/DhbD4Gbzw1-/)). In stories she says what she wants for her birthday is "experiences": flowers (Duane surprised her with a bouquet that morning), waking up on the beach, "very, very nice things," and a private beachfront resort suite for the two of them.
+- **Capricorn self-portrait (story).** "I am a Capricorn. We are supposedly stubborn. We work very hard. We also play very hard. We like nice things. We are very loyal. We love very hard. We don't forget, so if you do us wrong, we don't forget it. We may forgive, but we never forget."
+- **"45 years, 45 lessons" series.** She posted one lesson per year of her life as Reels, a few mirrored in stories with on-screen text; the lessons whose text the sync captured:
+  - **#44: long-lasting relationships ([Reel](https://www.instagram.com/reel/DhbGJCCzncc/)).** "I love and value long lasting relationships." Spoken: she and Duane both come from families where the parents stayed married a very long time, so that is the experience they got and gave their children. "We've been married for 23 years now. We went through so many hard times… paycheck to paycheck… doing okay… making hundreds of thousands… making millions. And we did all that together. And I think that's the beauty of it."
+  - **#43: a belief is just a thought ([Reel](https://www.instagram.com/reel/DhbJ3K1zByS/)).** On-screen: "A belief is just a thought you're keep thinking over and over again. You want a different life?? Change your thoughts."
+  - **#42: believe people the first time ([Reel](https://www.instagram.com/reel/DhbKoO_TMnO/)).** "When people show you who they are BELIEVE them right away!! Because that's WHO they truly are." Caption: "Believe them cause that's their character."
+  - **#39: "I retired him ladies" ([Reel](https://www.instagram.com/reel/DhbWHntz8cU/)).** About Duane (#goaldigger): her income let him retire (see [[Duane]]).
+  - **#38: marry well ([Reel](https://www.instagram.com/reel/DhbYfOKz13B/)).** "Who you chose as your life partner is MOST important and they should be your BIGGEST cheerleader." Story text: "He is the main reason to my success. Marry well ladies! Your husbands should be your biggest cheerleaders. And if he is not, you need a new husband. Sorry. I said it. lol"
+  - Lessons #45, #41 and #40 were posted without readable text.
+- **Action, not thought ([Reel](https://www.instagram.com/reel/DhbMeh-TNtP/)).** "Life is a series of our ACTIONS. You can't think yourself into a different life. You got here because of your ACTION!! And that's the only way out too."
+- **Reading.** A story shows she is reading *The Subtle Art of Not Giving a F\*ck*.
+- Skipped (Dec 26): the weirdest-commission-purchase Reel and story (comment-for-27%-off giveaway; promo), a reshared affirmation clip, a flower-shop tag story, Duane-voiced clips, lyrics and cut-off fragments, and tag-only stories.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -252,3 +267,5 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Gogo Bethke]] — Dec 23: closings no longer her proof of value, leads #teamgogo and coaches women owners; cooks Hungarian and homemade mayo as love for family
 - [[Gogo Bethke]] — Dec 24: her mom's birthday on Christmas Eve (communist-era birth certificate quirk), AI Christmas photo, missing family abroad, church on Christmas Eve
 - [[Gogo Bethke]] — Dec 25: Christmas Day church, Matthew 19:26 and "with God all things are possible"
+- [[Gogo Bethke]] — Dec 26: turning 45, Capricorn self-portrait, 45 lessons from 45 years (23-year marriage, marry well, believe people, action over thought)
+- [[Mindset]] — Dec 26: "a belief is just a thought", "believe them", "you can't think yourself into a different life"
