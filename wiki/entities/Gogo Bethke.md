@@ -352,6 +352,12 @@ Source: [[Instagram — 2026-12 (Gogo Bethke)]].
 
 - **Christmas Day faith.** Church in the morning, then a Reel captioned only with Matthew 19:26 ("with God all things are possible") and a story reading a short poem aloud: "Every door was locked, every hope denied, but then I heard a whisper, soft and clear, with God all things are possible right here." See [[Instagram — 2026-12 (Gogo Bethke)]].
 
+## Dec 27 2026 (Instagram)
+
+- **Her 45th birthday (Dec 27).** Spent on the Gulf beach with Duane and friends, celebrating all week. In the 45-lessons series she tells of a masseuse who laughed when she called a friend's solo move to Panama crazy: "isn't that what you did?" She came alone at 21 to a continent where she knew no one, and says we often fail to notice the magnitude of what we did because we just decided and did it (lesson #36). Birthday lessons: "Book the trips. Be silly" (#34) and dance with your husband and friends (#33). Beliefs and power lessons are in [[Mindset]].
+
+Source: [[Instagram — 2026-12 (Gogo Bethke)]].
+
 ## Dec 26 2026 (Instagram)
 
 - **Turning 45 (Dec 27).** "Turning 45 on the beach tomorrow. Very much a #capricorn." Birthday wish: "I just want to wake up on the beach and have a heart to heart with God." She wants experiences over things: flowers (a bouquet from [[Duane]]), the beach, and a private beachfront suite. Her Capricorn self-description: "We work very hard. We also play very hard… We love very hard. We don't forget."

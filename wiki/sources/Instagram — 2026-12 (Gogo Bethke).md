@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-26 (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-27 (UTC).
 
 ## Key Takeaways
 
@@ -206,6 +206,16 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **Reading.** A story shows she is reading *The Subtle Art of Not Giving a F\*ck*.
 - Skipped (Dec 26): the weirdest-commission-purchase Reel and story (comment-for-27%-off giveaway; promo), a reshared affirmation clip, a flower-shop tag story, Duane-voiced clips, lyrics and cut-off fragments, and tag-only stories.
 
+### Dec 27 (UTC) — Her 45th birthday: lessons #37 to #33
+
+- **Birthday on the beach.** Her birthday is Dec 27; she spent it on the Gulf with Duane ("Coffee for my Queen" story from [[Duane]]), friends, and a week-long celebration. Caption: "This bday trip has been amazing 🤩" ([Reel](https://www.instagram.com/reel/DhdLbfsTJkl/)). Dinner the night before with Michigan friends ([post](https://www.instagram.com/p/Dhboi3SG43r/)).
+- **#37: the power of words ([Reel](https://www.instagram.com/reel/Dhc_rz3TDur/)).** "Everything starts on the fundamental level… 1st you have to watch your thoughts 💭. You def can't say things into existence unless you really want that result. Watch the words you speak! Cause you have the power to speak them into existence."
+- **#36: you are more powerful than you remember ([Reel](https://www.instagram.com/reel/DhdJXZ4TWKE/)).** "You are POWERFUL my friend! When you make a decision you can do ANYTHING! And impossible things become ordinary… And sometimes we forget how AMAZING we are! Magnificent creations of God! And God lives through us." In the story version she tells the setup: a masseuse from Trinidad laughed when Gogo called a friend's move alone to Panama crazy ("isn't that what you did?"). Gogo came alone at 21 to a continent where she knew no one. Her point: "you just sometimes don't even realize the magnitude of things that you are doing because you just made a decision… and then we did it." She asks people to slow down, notice what they have overlooked in their own lives, and thank God for guiding them through it.
+- **#35: ([Reel](https://www.instagram.com/reel/DhdJ8mTTpRU/)).** On-screen text: "The only reason we should ever look back is to see how far we have come."
+- **#34 (story).** "Book the trips. Be silly. No one ever remembered 'do you remember when we stayed home for my bday?!'. no one said ever."
+- **#33: dance ([Reel](https://www.instagram.com/reel/Dhdv6wdz_0r/)).** "Dance with your husband or your friend's husbands…" (story: dance with your friends and their husbands for your bday).
+- Skipped (Dec 27): the "stupidest thing I bought with a commission check" Reel (comment-for-27%-off giveaway), birthday-greeting reshares from team and friends, a song-lyric transcript, a selfie and photo stories without text, and tag-only or Duane-voiced stories.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -269,3 +279,5 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Gogo Bethke]] — Dec 25: Christmas Day church, Matthew 19:26 and "with God all things are possible"
 - [[Gogo Bethke]] — Dec 26: turning 45, Capricorn self-portrait, 45 lessons from 45 years (23-year marriage, marry well, believe people, action over thought)
 - [[Mindset]] — Dec 26: "a belief is just a thought", "believe them", "you can't think yourself into a different life"
+- [[Gogo Bethke]] — Dec 27: 45th birthday on the Gulf, lesson #36 (the Panama friend and her own move at 21), trips and dancing for birthdays
+- [[Mindset]] — Dec 27: #37 watch your words, #36 you are more powerful than you remember, #35 look back only to see how far you have come
