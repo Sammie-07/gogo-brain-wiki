@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-27 (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-28 (UTC).
 
 ## Key Takeaways
 
@@ -216,6 +216,15 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **#33: dance ([Reel](https://www.instagram.com/reel/Dhdv6wdz_0r/)).** "Dance with your husband or your friend's husbands…" (story: dance with your friends and their husbands for your bday).
 - Skipped (Dec 27): the "stupidest thing I bought with a commission check" Reel (comment-for-27%-off giveaway), birthday-greeting reshares from team and friends, a song-lyric transcript, a selfie and photo stories without text, and tag-only or Duane-voiced stories.
 
+### Dec 28 (UTC) — Opinions, designer pieces after the basics, and 2027
+
+- **#33: do not listen to the opinions ([Reel](https://www.instagram.com/reel/Dhf-NWLzNH3/)).** "People will always have opinions and they will tell u them. Very IMPORTANT that you do NOT listen to them."
+- **#31: you are different in everyone's eyes ([Reel](https://www.instagram.com/reel/Dhgsho9zp-H/)).** "You are different in everyone's eyes and you can not change their minds. You can't please them. You just stay you and let them all form their opinion based on the version of you they got to meet. You just be you boo."
+- **#32: the birthday-purse tradition, in the right order ([Reel](https://www.instagram.com/reel/DhgrIlLz0ta/)).** She read an article about a woman who bought herself a Chanel piece every birthday and left a multi-million-dollar collection to her kids and grandkids: "I'm going to be that lady. Just that my collection will have #gucci #louisvuitton #davidyurman #rolex." The condition: "Don't buy these until you are debt free. Exhausted your 401K. Own multiple real estates. Then can come the purses."
+- **Coaching for 2027.** In two captions she says she is taking **5 new coaching clients for the whole year**, promising to show "how I went from broke agent to team leader, to millionaire investor, to million dollar coach, how I retired my husband and everything in between. Serious inquiries only." (Separate from the Circle.)
+- **Goodbye 2026.** A "2027 here we come" Reel in pink ([Reel](https://www.instagram.com/reel/Dhfv2yIzN06/)); story: "Goodbye 2026, thank you for everything. Now welcome 2027, it's time to break all the limits."
+- Skipped (Dec 27 evening and Dec 28): birthday-greeting reshares from team and friends, photo and tag-only stories, a gift thank-you reshare, music and lyric transcripts, the "weirdest thing in a contract" giveaway Reel (barn, collectible car and cat in a purchase agreement; comment-for-27%-off promo) and its caption, and the story versions of lessons #31-#33 (on-screen text and song audio only).
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -281,3 +290,6 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Mindset]] — Dec 26: "a belief is just a thought", "believe them", "you can't think yourself into a different life"
 - [[Gogo Bethke]] — Dec 27: 45th birthday on the Gulf, lesson #36 (the Panama friend and her own move at 21), trips and dancing for birthdays
 - [[Mindset]] — Dec 27: #37 watch your words, #36 you are more powerful than you remember, #35 look back only to see how far you have come
+- [[Gogo Bethke]] — Dec 28: 5 coaching spots for 2027, debt-free-first designer-collection rule, "Goodbye 2026"
+- [[Mindset]] — Dec 28: #33 don't listen to opinions, #31 be you, #32 order of luxury
+- [[Wealth Building]] — Dec 28: buy the purses after debt-free, 401K exhausted, multiple properties
