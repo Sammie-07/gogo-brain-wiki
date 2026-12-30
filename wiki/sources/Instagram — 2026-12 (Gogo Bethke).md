@@ -225,6 +225,11 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **Goodbye 2026.** A "2027 here we come" Reel in pink ([Reel](https://www.instagram.com/reel/Dhfv2yIzN06/)); story: "Goodbye 2026, thank you for everything. Now welcome 2027, it's time to break all the limits."
 - Skipped (Dec 27 evening and Dec 28): birthday-greeting reshares from team and friends, photo and tag-only stories, a gift thank-you reshare, music and lyric transcripts, the "weirdest thing in a contract" giveaway Reel (barn, collectible car and cat in a purchase agreement; comment-for-27%-off promo) and its caption, and the story versions of lessons #31-#33 (on-screen text and song audio only).
 
+## Dec 29 (caption and story)
+- **"Not every story is a funny one" (birthday-week Reel, [permalink](https://www.instagram.com/reel/DhiPwLaO-U7/)).** A foster family with a ton of kids could only buy HUD homes. Gogo showed them 40+ houses, went on vacation, and her backup did not follow her instructions, so the family went under contract with the listing agent at an open house. "I cried. But God paid me back." She asks agents to share the deal that made them cry; the GoGet'Em Community offer attached (27% off for members) is promotional and not recorded here.
+- **Revenue share as legacy (story).** Gogo says revenue share can be built to pass to her children "so when I pass, my kids are taken care of," and jokes that her grandkids will be millionaires, "not just real estate and not just passive income."
+- Skipped: a reshared Seattle landlord-rules clip (not Gogo's words).
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -293,3 +298,5 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Gogo Bethke]] — Dec 28: 5 coaching spots for 2027, debt-free-first designer-collection rule, "Goodbye 2026"
 - [[Mindset]] — Dec 28: #33 don't listen to opinions, #31 be you, #32 order of luxury
 - [[Wealth Building]] — Dec 28: buy the purses after debt-free, 401K exhausted, multiple properties
+- [[Gogo Bethke]] — Dec 29: the foster-family HUD deal lost when her backup did not follow instructions ("I cried. But God paid me back.")
+- [[Wealth Building]] — Dec 29: revenue share can be built to pass to her children
