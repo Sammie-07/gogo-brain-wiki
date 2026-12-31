@@ -230,6 +230,9 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - **Revenue share as legacy (story).** Gogo says revenue share can be built to pass to her children "so when I pass, my kids are taken care of," and jokes that her grandkids will be millionaires, "not just real estate and not just passive income."
 - Skipped: a reshared Seattle landlord-rules clip (not Gogo's words).
 
+## Dec 30 (caption)
+- **The stranger's cat at a showing (last birthday-week Reel, [permalink](https://www.instagram.com/reel/Dhk4EICO6sQ/)).** As a brand-new agent showing a lake house in Pinckney, Michigan in the middle of winter, she saw a cat on the upstairs balcony "looking cold" and let it in, then realized the sellers might not have a cat and had to call the listing agent. She asks followers for the weirdest thing that ever happened at a showing. The 27%-off GoGet'Em offer and the funniest-story contest are promotional and not recorded here.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -300,3 +303,4 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Wealth Building]] — Dec 28: buy the purses after debt-free, 401K exhausted, multiple properties
 - [[Gogo Bethke]] — Dec 29: the foster-family HUD deal lost when her backup did not follow instructions ("I cried. But God paid me back.")
 - [[Wealth Building]] — Dec 29: revenue share can be built to pass to her children
+- [[Gogo Bethke]] — Dec 30: new-agent story of letting a stranger's cat into a Pinckney, Michigan lake-house showing
