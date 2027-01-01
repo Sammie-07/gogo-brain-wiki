@@ -9,7 +9,7 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 
 # Instagram — 2026-12 (Gogo Bethke)
 
-> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-28 (UTC).
+> Meaningful captions and stories from @gogosrealestate, ingested daily. Raw: [[Clippings/instagram/2026-12.md]] and [[Clippings/instagram/stories/2026-12.md]]. Covers 2026-12-01 to 2026-12-31 (UTC).
 
 ## Key Takeaways
 
@@ -233,6 +233,13 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 ## Dec 30 (caption)
 - **The stranger's cat at a showing (last birthday-week Reel, [permalink](https://www.instagram.com/reel/Dhk4EICO6sQ/)).** As a brand-new agent showing a lake house in Pinckney, Michigan in the middle of winter, she saw a cat on the upstairs balcony "looking cold" and let it in, then realized the sellers might not have a cat and had to call the listing agent. She asks followers for the weirdest thing that ever happened at a showing. The 27%-off GoGet'Em offer and the funniest-story contest are promotional and not recorded here.
 
+## Dec 31 (caption and stories)
+- **Life traded for money ([post](https://www.instagram.com/p/DhoH-bVm9bs/)).** "you get to decide how much life you are willing to trade for how much money." Going into 2027, she says, make that choice consciously. She has a few coaching spots open for 2027 (DM her personally, serious applicants only).
+- **Pace of work (story, [permalink](https://www.instagram.com/stories/gogosrealestate/4064533910750334478)).** On-screen: "your work will take exactly as long as you decide it takes." Spoken over it: "New chapter, new energy, new era."
+- **New Year's Eve at home (stories).** She called her parents and her sister abroad to wish them Happy New Year. Her mom reminded her of family superstitions: no running laundry and no cooking chicken between the holidays. Gogo's plan was laundry in her comfies, takeout from a local restaurant, eye patches, the fireplace outside and a lazy night of TV.
+- Skipped: a "show us you in 2017" add-yours sticker and two other sticker-only stories, and a story in Duane's voice (not Gogo's words).
+- Note: no Instagram posts or stories had been captured after Dec 31 22:02 UTC.
+
 ## Wiki Pages Updated
 - [[Gogo Bethke]] — Dec 1: rug banter with Duane while furnishing the Airbnb; Dec 2: wage-responsibility stress and support system, Duane as "my person", two weeks at the cabin
 - [[Real Estate Teams]] — Dec 2: carrying a team's payroll and what keeps the stress manageable
@@ -304,3 +311,5 @@ tags: [instagram, captions, stories, family, airbnb, duane, ai, investing]
 - [[Gogo Bethke]] — Dec 29: the foster-family HUD deal lost when her backup did not follow instructions ("I cried. But God paid me back.")
 - [[Wealth Building]] — Dec 29: revenue share can be built to pass to her children
 - [[Gogo Bethke]] — Dec 30: new-agent story of letting a stranger's cat into a Pinckney, Michigan lake-house showing
+- [[Gogo Bethke]] — Dec 31: New Year's Eve at home, family superstitions, coaching spots open for 2027
+- [[Mindset]] — Dec 31: "how much life you are willing to trade for how much money", work takes as long as you decide
