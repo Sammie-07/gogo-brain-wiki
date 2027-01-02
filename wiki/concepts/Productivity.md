@@ -79,6 +79,7 @@ sources:
   - "[[The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]]"
   - "[[teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]]"
   - "[[Instagram — 2026-12 (Gogo Bethke)]]"
+  - "[[Instagram — 2027-01 (Gogo Bethke)]]"
 updated: 2027-01-02
 ---
 
