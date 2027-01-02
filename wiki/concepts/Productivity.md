@@ -79,7 +79,7 @@ sources:
   - "[[The Circle Coaching — Kristy's AI Q&A, Grok Bots, AI-Run Operations and Written Accountability (de-identified)]]"
   - "[[teamgogo Training — Muse as a Scheduled Team, AI Security and Holiday Halo Prompts (Dec 2026)]]"
   - "[[Instagram — 2026-12 (Gogo Bethke)]]"
-updated: 2026-12-21
+updated: 2027-01-02
 ---
 
 # Productivity
@@ -1091,3 +1091,6 @@ Asked "How do you get everything done?" while renovating the Michigan lake house
 
 ## Pre-Shooting Launch Content and "Fear of Letting Go" (Instagram, Nov 20 2026)
 Gogo pre-shot 7 posts and ads in one sitting so Black Friday, which fell mid-trip, didn't need her on her phone: "If your business needs you glued to your phone on launch day, you're the bottleneck." She says she'd rather work a Taco Bell night shift than read a script, so her team gives her talking points, not scripts. Her bottleneck confession: "I was every single one of these. I called it high standards. It was really fear of letting go." The fix is "not working harder": look at your numbers, team and time to find where you are the bottleneck (the pitch for hiring her as CEO). Source: [[Instagram — 2026-11 (Gogo Bethke)]].
+
+## Three Steps to Cut Your Hours (Instagram, Jan 1 2027)
+How she halved her time: (1) remove from your calendar everything that isn't making you money, including things you do only because you always have; (2) work only in your lane, the natural talent you'd do for free (hers: social media, marketing, being in front of people, which is why she held top producers' open houses); (3) multiply the numbers, with a higher close rate or $500,000 open houses instead of $250,000 ones: "same amount of time... double the commission." See [[Instagram — 2027-01 (Gogo Bethke)]].

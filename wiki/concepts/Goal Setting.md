@@ -1,8 +1,8 @@
 ---
 type: concept
 tags: [goal-setting, mindset, real-estate, productivity]
-sources: ["[[teamgogo Training — Kim Fraser on Farming, Open Houses and Listing Dominance in a Down Market, plus eXp MCP and REMLO (Oct 2026)]]", "[[How to Eat an Elephant — 2026 Goals]]"]
-updated: 2026-10-16
+sources: ["[[teamgogo Training — Kim Fraser on Farming, Open Houses and Listing Dominance in a Down Market, plus eXp MCP and REMLO (Oct 2026)]]", "[[How to Eat an Elephant — 2026 Goals]]", "[[Instagram — 2027-01 (Gogo Bethke)]]"]
+updated: 2027-01-02
 ---
 
 # Goal Setting
@@ -112,3 +112,6 @@ Source: [[teamgogo Training — Kim Fraser on Farming, Open Houses and Listing D
 - [[Productivity]]
 - [[Real Estate Math]]
 - [[Gogo Bethke]]
+
+## The 2027 Challenge: Same Goal in Half the Time (Instagram, Jan 1 2027)
+Gogo's New Year challenge: first set the goal concretely (places, money in the bank, debt paid, time off, vacations), then imagine reaching it in half the time. Her own proof: $1.5 million in 2025 on 40-hour weeks and three months off, and $1.5 million in 2026 on 20 hours and three months off. "What gets celebrated, gets duplicated." See [[Instagram — 2027-01 (Gogo Bethke)]].
